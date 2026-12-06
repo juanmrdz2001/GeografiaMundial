@@ -27,15 +27,17 @@ const BONO_ETAPA = 500;
 
 const ETAPAS_POR_BLOQUE = 12; // 38 fáciles permiten 12 etapas sin repetir.
 
+const pantallaMovil = window.matchMedia('(max-width: 760px), (pointer: coarse) and (max-width: 1000px)');
 const map = L.map('map', {
 
     worldCopyJump: false,
 
-    minZoom: 2,
+    minZoom: pantallaMovil.matches ? 0 : 2,
+    zoomSnap: pantallaMovil.matches ? 0.25 : 1,
 
     maxZoom: 12
 
-}).setView([15, 0], 2);
+}).setView(pantallaMovil.matches ? [15, -85] : [15, 0], pantallaMovil.matches ? 1 : 2);
 
 // Mantiene la capa de OpenStreetMap que ya funciona sin clave API.
 
@@ -46,6 +48,36 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; OpenStreetMap contributors'
 
 }).addTo(map);
+
+// Navegación móvil: las barras cambian el centro, no registran respuestas.
+const barraNorte = $('mapa-norte');
+const barraEste = $('mapa-este');
+function sincronizarBarras() {
+    const centro = map.getCenter().wrap();
+    barraNorte.value = Math.max(-80, Math.min(80, centro.lat));
+    barraEste.value = centro.lng;
+}
+barraNorte.addEventListener('input', () => {
+    map.panTo([Number(barraNorte.value), map.getCenter().lng], { animate: false });
+});
+barraEste.addEventListener('input', () => {
+    map.panTo([map.getCenter().lat, Number(barraEste.value)], { animate: false });
+});
+map.on('moveend zoomend', sincronizarBarras);
+function vistaInicialMovil() {
+    if (!pantallaMovil.matches) return;
+    map.invalidateSize({ pan: false });
+    map.fitBounds([[ -56, -168 ], [ 73, -35 ]], { padding: [8, 8], animate: false, maxZoom: 2 });
+    sincronizarBarras();
+}
+pantallaMovil.addEventListener('change', () => {
+    map.options.zoomSnap = pantallaMovil.matches ? 0.25 : 1;
+    map.setMinZoom(pantallaMovil.matches ? 0 : 2);
+    if (!$('mapa-marco').hidden) {
+        map.invalidateSize();
+        if (pantallaMovil.matches) vistaInicialMovil();
+    }
+});
 
 let paises = [];
 
@@ -81,6 +113,61 @@ let preguntaCapitalTerritorio = false;
 let preguntaFoto = false;
 let lugarActual = null;
 let lugares = {};
+let cuestionario = [];
+let usadas = new Set();
+let multiple = null;
+function mostrarMultiple(grado) {
+    const disponibles = cuestionario.filter(q => q.grado === grado && !usadas.has(q.id));
+    if (!disponibles.length) return false;
+    multiple = mezclar(disponibles)[0];
+    usadas.add(multiple.id);
+    actual = null;
+    preguntaBandera = preguntaCapitalTerritorio = preguntaFoto = false;
+    $('panel-bandera').style.display = 'none';
+    mostrarFoto();
+    $('mapa-marco').hidden = true;
+    $('panel-opciones').hidden = false;
+    $('level').textContent = `Etapa ${etapa}: Cultura geográfica`;
+    $('round').textContent = `Pregunta ${pregunta + 1}/6 · ${NOMBRES[grado]}`;
+    actualizarMarcadores();
+    actualizarProgreso();
+    $('question').textContent = multiple.pregunta;
+    $('limit').textContent = `Selecciona una respuesta · ${({ 1: 500, 2: 750, 3: 1000 })[grado].toLocaleString('es-MX')} puntos`;
+    $('feedback').textContent = 'Elige una de las cuatro opciones.';
+    $('opciones').replaceChildren();
+    mezclar(multiple.opciones).forEach((opcion, i) => {
+        const boton = document.createElement('button');
+        boton.type = 'button';
+        boton.textContent = `${'ABCD'[i]}. ${opcion}`;
+        boton.dataset.opcion = opcion;
+        boton.addEventListener('click', () => responderMultiple(opcion, boton));
+        $('opciones').appendChild(boton);
+    });
+    return true;
+}
+function responderMultiple(opcion, boton) {
+    if (!multiple || respondida || terminado) return;
+    respondida = true;
+    const acierto = opcion === multiple.correcta;
+    const ganados = acierto ? ({ 1: 500, 2: 750, 3: 1000 })[SECUENCIA[pregunta]] : 0;
+    if (acierto) { puntos += ganados; aciertos++; } else vidas--;
+    for (const b of $('opciones').children) {
+        b.disabled = true;
+        if (b.dataset.opcion === multiple.correcta) b.classList.add('correcta');
+        else if (b === boton) b.classList.add('incorrecta');
+    }
+    const mensaje = (acierto ? `✅ ¡Correcto! +${ganados.toLocaleString('es-MX')} puntos. ` : '❌ Pierdes una vida. Respuesta: ' + multiple.correcta + '. ') + multiple.explicacion;
+    $('feedback').textContent = mensaje;
+    guardarRecord();
+    actualizarMarcadores();
+    actualizarProgreso(pregunta + 1);
+    if (!vidas) {
+        finalizar('¡Fin de la partida!');
+        $('panel-opciones').hidden = false;
+        $('feedback').textContent = mensaje + ' Pulsa «Reiniciar partida» para jugar otra vez.';
+    } else $('next').disabled = false;
+}
+
 function descripcionLugar(p) {
     const lugar = lugarActual;
     return lugar?.nombre ? ` Lugar emblemático: ${lugar.nombre}${lugar.ciudad ? ' — ' + lugar.ciudad : ''}, ${p.pais}.` : ` Este lugar se encuentra en ${p.pais}.`;
@@ -135,13 +222,18 @@ function mezclar(lista) {
 
 }
 
+// Ajusta una longitud a la copia del mundo más cercana a la referencia.
+function longitudCercana(lon, referencia) {
+    return referencia + ((lon - referencia + 180) % 360 + 360) % 360 - 180;
+}
+
 function distanciaKm(lat1, lon1, lat2, lon2) {
 
     const r = Math.PI / 180;
 
     const a = (lat2 - lat1) * r;
 
-    const b = (lon2 - lon1) * r;
+    const b = (longitudCercana(lon2, lon1) - lon1) * r;
 
     const h = Math.sin(a / 2) ** 2 +
 
@@ -333,7 +425,7 @@ function actualizarMarcadores() {
 
 }
 
-// Cada ciclo de 9 preguntas contiene 6 normales, 1 bandera, 1 capital y 1 fotografía si hay disponible.
+// Cada ciclo de 10 preguntas añade una pregunta de opción múltiple.
 
 function crearPanelBandera() {
 
@@ -398,9 +490,14 @@ function mostrarPregunta() {
     const grado = SECUENCIA[pregunta];
 
     preguntasTotales++;
-    const posicionCiclo = (preguntasTotales - 1) % 9 + 1;
+    const posicionCiclo = (preguntasTotales - 1) % 10 + 1;
     preguntaFotoRespaldo = false;
     lugarActual = null;
+    multiple = null;
+    $('panel-opciones').hidden = true;
+    $('mapa-marco').hidden = false;
+    if (posicionCiclo === 10 && mostrarMultiple(grado)) return;
+    map.invalidateSize();
     const candidatoFoto = posicionCiclo === 9 ? tomarPaisFoto(grado) : null;
     preguntaFoto = Boolean(candidatoFoto);
     actual = candidatoFoto || tomarPais(grado);
@@ -450,13 +547,14 @@ function mostrarPregunta() {
 
     $('limit').textContent = `Distancia máxima: ${limite.toLocaleString('es-MX')} km`;
 
-    $('feedback').textContent = 'Haz clic sobre el mapa para responder.';
+    $('feedback').textContent = pantallaMovil.matches ? 'Toca el mapa para responder. Usa las barras o desliza para navegar.' : 'Haz clic sobre el mapa para responder.';
 
 }
 
 function finalizar(mensaje) {
 
     terminado = true;
+    $('panel-opciones').hidden = true;
 
     respondida = true;
 
@@ -480,7 +578,7 @@ function finalizar(mensaje) {
 
 function responder(evento) {
 
-    if (respondida || terminado || !actual) return;
+    if (multiple || respondida || terminado || !actual) return;
 
     respondida = true;
 
@@ -496,7 +594,7 @@ function responder(evento) {
 
     const respuesta = [evento.latlng.lat, evento.latlng.lng];
 
-    const correcto = [lat, lon];
+    const correcto = [lat, longitudCercana(lon, respuesta[1])];
 
     const km = Math.round(distanciaKm(...respuesta, ...correcto));
 
@@ -528,11 +626,16 @@ function responder(evento) {
 
     }).addTo(map));
 
+    // Centra el mapa en el tramo corto cuando cruza el antimeridiano.
+    if (Math.abs(lon - respuesta[1]) > 180) {
+        map.fitBounds(L.latLngBounds([respuesta, correcto]), { padding: [35, 35], maxZoom: 5 });
+    }
+
     $('feedback').textContent = `${acierto ? '✅ ¡Acertaste!' : '❌ Demasiado lejos.'} ` +
 
         `Error: ${km.toLocaleString('es-MX')} km. +${ganados} puntos.` +
 
-        (acierto ? '' : ' Pierdes una vida.') +
+        (acierto ? '' : ` Pierdes una vida. Ubicación correcta: ${tipoUbicacion === 'pais' ? actual.pais : actual.capital + ', ' + actual.pais}.`) +
 
         (preguntaBandera ? ` La bandera corresponde a ${actual.pais}.` : '') +
 
@@ -549,10 +652,8 @@ function responder(evento) {
 
         const respuestaFinal = $('feedback').textContent;
         finalizar('¡Fin de la partida!');
-        if (preguntaFoto) {
-            $('panel-foto').hidden = false;
-            $('feedback').textContent = respuestaFinal + ' Pulsa «Reiniciar partida» para jugar otra vez.';
-        }
+        if (preguntaFoto) $('panel-foto').hidden = false;
+        $('feedback').textContent = respuestaFinal + ' Pulsa «Reiniciar partida» para jugar otra vez.';
 
     } else {
 
@@ -647,6 +748,8 @@ function reiniciar() {
     aciertos = 0;
 
     preguntasTotales = 0;
+    usadas.clear();
+    multiple = null;
 
     preguntaBandera = false;
 
@@ -658,6 +761,7 @@ function reiniciar() {
     prepararBolsas();
 
     mostrarPregunta();
+    vistaInicialMovil();
 
 }
 
@@ -726,6 +830,12 @@ async function iniciar() {
         } catch (error) {
             console.warn('No se pudo cargar lugares.json:', error);
         }
+        try {
+            const r = await fetch('./preguntas.json', { cache: 'no-store' });
+            if (!r.ok) throw new Error(`HTTP ${r.status}`);
+            const lista = await r.json();
+            cuestionario = lista.filter(q => q && [1,2,3].includes(q.grado) && typeof q.pregunta === 'string' && Array.isArray(q.opciones) && q.opciones.length === 4 && new Set(q.opciones).size === 4 && q.opciones.includes(q.correcta) && typeof q.explicacion === 'string');
+        } catch (error) { console.warn('No se pudo cargar preguntas.json:', error); }
         reiniciar();
 
     } catch (error) {

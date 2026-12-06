@@ -1,0 +1,1682 @@
+[
+  {
+    "id": 1,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de México?",
+    "opciones": [
+      "Buenos Aires",
+      "París",
+      "Ciudad de México",
+      "Londres"
+    ],
+    "correcta": "Ciudad de México",
+    "explicacion": "Ciudad de México es la capital de México."
+  },
+  {
+    "id": 2,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Ciudad de México?",
+    "opciones": [
+      "Reino Unido",
+      "Brasil",
+      "México",
+      "Italia"
+    ],
+    "correcta": "México",
+    "explicacion": "Ciudad de México es la capital de México."
+  },
+  {
+    "id": 3,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "opciones": [
+      "Roma",
+      "Moscú",
+      "Pekín",
+      "París"
+    ],
+    "correcta": "París",
+    "explicacion": "París es la capital de Francia."
+  },
+  {
+    "id": 4,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital París?",
+    "opciones": [
+      "Francia",
+      "Brasil",
+      "Egipto",
+      "Rusia"
+    ],
+    "correcta": "Francia",
+    "explicacion": "París es la capital de Francia."
+  },
+  {
+    "id": 5,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de España?",
+    "opciones": [
+      "El Cairo",
+      "Madrid",
+      "Ciudad de México",
+      "Tokio"
+    ],
+    "correcta": "Madrid",
+    "explicacion": "Madrid es la capital de España."
+  },
+  {
+    "id": 6,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Madrid?",
+    "opciones": [
+      "Perú",
+      "Reino Unido",
+      "China",
+      "España"
+    ],
+    "correcta": "España",
+    "explicacion": "Madrid es la capital de España."
+  },
+  {
+    "id": 7,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Italia?",
+    "opciones": [
+      "Buenos Aires",
+      "Bogotá",
+      "Ottawa",
+      "Roma"
+    ],
+    "correcta": "Roma",
+    "explicacion": "Roma es la capital de Italia."
+  },
+  {
+    "id": 8,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Roma?",
+    "opciones": [
+      "Cuba",
+      "Brasil",
+      "Reino Unido",
+      "Italia"
+    ],
+    "correcta": "Italia",
+    "explicacion": "Roma es la capital de Italia."
+  },
+  {
+    "id": 9,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Reino Unido?",
+    "opciones": [
+      "Bogotá",
+      "Madrid",
+      "Pekín",
+      "Londres"
+    ],
+    "correcta": "Londres",
+    "explicacion": "Londres es la capital de Reino Unido."
+  },
+  {
+    "id": 10,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Londres?",
+    "opciones": [
+      "Rusia",
+      "España",
+      "Chile",
+      "Reino Unido"
+    ],
+    "correcta": "Reino Unido",
+    "explicacion": "Londres es la capital de Reino Unido."
+  },
+  {
+    "id": 11,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Alemania?",
+    "opciones": [
+      "Tokio",
+      "Berlín",
+      "Atenas",
+      "Bogotá"
+    ],
+    "correcta": "Berlín",
+    "explicacion": "Berlín es la capital de Alemania."
+  },
+  {
+    "id": 12,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Berlín?",
+    "opciones": [
+      "España",
+      "Japón",
+      "Alemania",
+      "Argentina"
+    ],
+    "correcta": "Alemania",
+    "explicacion": "Berlín es la capital de Alemania."
+  },
+  {
+    "id": 13,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Japón?",
+    "opciones": [
+      "La Habana",
+      "Moscú",
+      "Tokio",
+      "Buenos Aires"
+    ],
+    "correcta": "Tokio",
+    "explicacion": "Tokio es la capital de Japón."
+  },
+  {
+    "id": 14,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Tokio?",
+    "opciones": [
+      "Francia",
+      "Cuba",
+      "Japón",
+      "Perú"
+    ],
+    "correcta": "Japón",
+    "explicacion": "Tokio es la capital de Japón."
+  },
+  {
+    "id": 15,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de China?",
+    "opciones": [
+      "Pekín",
+      "Lima",
+      "Ottawa",
+      "Tokio"
+    ],
+    "correcta": "Pekín",
+    "explicacion": "Pekín es la capital de China."
+  },
+  {
+    "id": 16,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Pekín?",
+    "opciones": [
+      "China",
+      "Canadá",
+      "Argentina",
+      "Reino Unido"
+    ],
+    "correcta": "China",
+    "explicacion": "Pekín es la capital de China."
+  },
+  {
+    "id": 17,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Rusia?",
+    "opciones": [
+      "Ottawa",
+      "La Habana",
+      "Moscú",
+      "El Cairo"
+    ],
+    "correcta": "Moscú",
+    "explicacion": "Moscú es la capital de Rusia."
+  },
+  {
+    "id": 18,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Moscú?",
+    "opciones": [
+      "Estados Unidos",
+      "Portugal",
+      "España",
+      "Rusia"
+    ],
+    "correcta": "Rusia",
+    "explicacion": "Moscú es la capital de Rusia."
+  },
+  {
+    "id": 19,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Argentina?",
+    "opciones": [
+      "Buenos Aires",
+      "El Cairo",
+      "Berlín",
+      "Madrid"
+    ],
+    "correcta": "Buenos Aires",
+    "explicacion": "Buenos Aires es la capital de Argentina."
+  },
+  {
+    "id": 20,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Buenos Aires?",
+    "opciones": [
+      "México",
+      "Estados Unidos",
+      "Rusia",
+      "Argentina"
+    ],
+    "correcta": "Argentina",
+    "explicacion": "Buenos Aires es la capital de Argentina."
+  },
+  {
+    "id": 21,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Chile?",
+    "opciones": [
+      "Roma",
+      "Lima",
+      "Santiago",
+      "Buenos Aires"
+    ],
+    "correcta": "Santiago",
+    "explicacion": "Santiago es la capital de Chile."
+  },
+  {
+    "id": 22,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Santiago?",
+    "opciones": [
+      "Estados Unidos",
+      "Chile",
+      "Rusia",
+      "México"
+    ],
+    "correcta": "Chile",
+    "explicacion": "Santiago es la capital de Chile."
+  },
+  {
+    "id": 23,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Perú?",
+    "opciones": [
+      "Washington D. C.",
+      "Lima",
+      "Tokio",
+      "Buenos Aires"
+    ],
+    "correcta": "Lima",
+    "explicacion": "Lima es la capital de Perú."
+  },
+  {
+    "id": 24,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Lima?",
+    "opciones": [
+      "México",
+      "Perú",
+      "Brasil",
+      "Estados Unidos"
+    ],
+    "correcta": "Perú",
+    "explicacion": "Lima es la capital de Perú."
+  },
+  {
+    "id": 25,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Colombia?",
+    "opciones": [
+      "Buenos Aires",
+      "Lima",
+      "Bogotá",
+      "Roma"
+    ],
+    "correcta": "Bogotá",
+    "explicacion": "Bogotá es la capital de Colombia."
+  },
+  {
+    "id": 26,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Bogotá?",
+    "opciones": [
+      "Canadá",
+      "España",
+      "Colombia",
+      "Brasil"
+    ],
+    "correcta": "Colombia",
+    "explicacion": "Bogotá es la capital de Colombia."
+  },
+  {
+    "id": 27,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Cuba?",
+    "opciones": [
+      "La Habana",
+      "Londres",
+      "Berlín",
+      "Lisboa"
+    ],
+    "correcta": "La Habana",
+    "explicacion": "La Habana es la capital de Cuba."
+  },
+  {
+    "id": 28,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital La Habana?",
+    "opciones": [
+      "Cuba",
+      "Canadá",
+      "Japón",
+      "Brasil"
+    ],
+    "correcta": "Cuba",
+    "explicacion": "La Habana es la capital de Cuba."
+  },
+  {
+    "id": 29,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Egipto?",
+    "opciones": [
+      "Atenas",
+      "Washington D. C.",
+      "Ottawa",
+      "El Cairo"
+    ],
+    "correcta": "El Cairo",
+    "explicacion": "El Cairo es la capital de Egipto."
+  },
+  {
+    "id": 30,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital El Cairo?",
+    "opciones": [
+      "México",
+      "Egipto",
+      "Chile",
+      "España"
+    ],
+    "correcta": "Egipto",
+    "explicacion": "El Cairo es la capital de Egipto."
+  },
+  {
+    "id": 31,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Grecia?",
+    "opciones": [
+      "París",
+      "Madrid",
+      "Atenas",
+      "Ciudad de México"
+    ],
+    "correcta": "Atenas",
+    "explicacion": "Atenas es la capital de Grecia."
+  },
+  {
+    "id": 32,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Atenas?",
+    "opciones": [
+      "Grecia",
+      "España",
+      "Estados Unidos",
+      "Chile"
+    ],
+    "correcta": "Grecia",
+    "explicacion": "Atenas es la capital de Grecia."
+  },
+  {
+    "id": 33,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Portugal?",
+    "opciones": [
+      "Brasilia",
+      "Tokio",
+      "Lisboa",
+      "Londres"
+    ],
+    "correcta": "Lisboa",
+    "explicacion": "Lisboa es la capital de Portugal."
+  },
+  {
+    "id": 34,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Lisboa?",
+    "opciones": [
+      "Italia",
+      "Cuba",
+      "Japón",
+      "Portugal"
+    ],
+    "correcta": "Portugal",
+    "explicacion": "Lisboa es la capital de Portugal."
+  },
+  {
+    "id": 35,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Estados Unidos?",
+    "opciones": [
+      "Lima",
+      "Washington D. C.",
+      "La Habana",
+      "Brasilia"
+    ],
+    "correcta": "Washington D. C.",
+    "explicacion": "Washington D. C. es la capital de Estados Unidos."
+  },
+  {
+    "id": 36,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Washington D. C.?",
+    "opciones": [
+      "Italia",
+      "Colombia",
+      "Estados Unidos",
+      "Francia"
+    ],
+    "correcta": "Estados Unidos",
+    "explicacion": "Washington D. C. es la capital de Estados Unidos."
+  },
+  {
+    "id": 37,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Brasil?",
+    "opciones": [
+      "Ottawa",
+      "Brasilia",
+      "El Cairo",
+      "Tokio"
+    ],
+    "correcta": "Brasilia",
+    "explicacion": "Brasilia es la capital de Brasil."
+  },
+  {
+    "id": 38,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Brasilia?",
+    "opciones": [
+      "Egipto",
+      "China",
+      "Rusia",
+      "Brasil"
+    ],
+    "correcta": "Brasil",
+    "explicacion": "Brasilia es la capital de Brasil."
+  },
+  {
+    "id": 39,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Canadá?",
+    "opciones": [
+      "París",
+      "Washington D. C.",
+      "Ciudad de México",
+      "Ottawa"
+    ],
+    "correcta": "Ottawa",
+    "explicacion": "Ottawa es la capital de Canadá."
+  },
+  {
+    "id": 40,
+    "grado": 1,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Ottawa?",
+    "opciones": [
+      "Grecia",
+      "Canadá",
+      "Estados Unidos",
+      "Cuba"
+    ],
+    "correcta": "Canadá",
+    "explicacion": "Ottawa es la capital de Canadá."
+  },
+  {
+    "id": 41,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Australia?",
+    "opciones": [
+      "Canberra",
+      "Helsinki",
+      "Hanói",
+      "Wellington"
+    ],
+    "correcta": "Canberra",
+    "explicacion": "Canberra es la capital de Australia."
+  },
+  {
+    "id": 42,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Canberra?",
+    "opciones": [
+      "Dinamarca",
+      "Hungría",
+      "Australia",
+      "Pakistán"
+    ],
+    "correcta": "Australia",
+    "explicacion": "Canberra es la capital de Australia."
+  },
+  {
+    "id": 43,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Nueva Zelanda?",
+    "opciones": [
+      "Manila",
+      "Dublín",
+      "Wellington",
+      "Rabat"
+    ],
+    "correcta": "Wellington",
+    "explicacion": "Wellington es la capital de Nueva Zelanda."
+  },
+  {
+    "id": 44,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Wellington?",
+    "opciones": [
+      "Austria",
+      "Hungría",
+      "Nueva Zelanda",
+      "Turquía"
+    ],
+    "correcta": "Nueva Zelanda",
+    "explicacion": "Wellington es la capital de Nueva Zelanda."
+  },
+  {
+    "id": 45,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Marruecos?",
+    "opciones": [
+      "Nairobi",
+      "Rabat",
+      "Dublín",
+      "Hanói"
+    ],
+    "correcta": "Rabat",
+    "explicacion": "Rabat es la capital de Marruecos."
+  },
+  {
+    "id": 46,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Rabat?",
+    "opciones": [
+      "Nueva Zelanda",
+      "Malasia",
+      "Turquía",
+      "Marruecos"
+    ],
+    "correcta": "Marruecos",
+    "explicacion": "Rabat es la capital de Marruecos."
+  },
+  {
+    "id": 47,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Kenia?",
+    "opciones": [
+      "Nairobi",
+      "Manila",
+      "Oslo",
+      "Nueva Delhi"
+    ],
+    "correcta": "Nairobi",
+    "explicacion": "Nairobi es la capital de Kenia."
+  },
+  {
+    "id": 48,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Nairobi?",
+    "opciones": [
+      "Tailandia",
+      "Polonia",
+      "Kenia",
+      "Pakistán"
+    ],
+    "correcta": "Kenia",
+    "explicacion": "Nairobi es la capital de Kenia."
+  },
+  {
+    "id": 49,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Corea del Sur?",
+    "opciones": [
+      "Seúl",
+      "Rabat",
+      "Nairobi",
+      "Varsovia"
+    ],
+    "correcta": "Seúl",
+    "explicacion": "Seúl es la capital de Corea del Sur."
+  },
+  {
+    "id": 50,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Seúl?",
+    "opciones": [
+      "Corea del Sur",
+      "Suecia",
+      "Marruecos",
+      "Tailandia"
+    ],
+    "correcta": "Corea del Sur",
+    "explicacion": "Seúl es la capital de Corea del Sur."
+  },
+  {
+    "id": 51,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Tailandia?",
+    "opciones": [
+      "Islamabad",
+      "Hanói",
+      "Varsovia",
+      "Bangkok"
+    ],
+    "correcta": "Bangkok",
+    "explicacion": "Bangkok es la capital de Tailandia."
+  },
+  {
+    "id": 52,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Bangkok?",
+    "opciones": [
+      "Kenia",
+      "Corea del Sur",
+      "India",
+      "Tailandia"
+    ],
+    "correcta": "Tailandia",
+    "explicacion": "Bangkok es la capital de Tailandia."
+  },
+  {
+    "id": 53,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Vietnam?",
+    "opciones": [
+      "Manila",
+      "Nueva Delhi",
+      "Hanói",
+      "Islamabad"
+    ],
+    "correcta": "Hanói",
+    "explicacion": "Hanói es la capital de Vietnam."
+  },
+  {
+    "id": 54,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Hanói?",
+    "opciones": [
+      "Hungría",
+      "Austria",
+      "India",
+      "Vietnam"
+    ],
+    "correcta": "Vietnam",
+    "explicacion": "Hanói es la capital de Vietnam."
+  },
+  {
+    "id": 55,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Filipinas?",
+    "opciones": [
+      "Canberra",
+      "Nueva Delhi",
+      "Manila",
+      "Wellington"
+    ],
+    "correcta": "Manila",
+    "explicacion": "Manila es la capital de Filipinas."
+  },
+  {
+    "id": 56,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Manila?",
+    "opciones": [
+      "Tailandia",
+      "Polonia",
+      "Dinamarca",
+      "Filipinas"
+    ],
+    "correcta": "Filipinas",
+    "explicacion": "Manila es la capital de Filipinas."
+  },
+  {
+    "id": 57,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Malasia?",
+    "opciones": [
+      "Seúl",
+      "Kuala Lumpur",
+      "Wellington",
+      "Dublín"
+    ],
+    "correcta": "Kuala Lumpur",
+    "explicacion": "Kuala Lumpur es la capital de Malasia."
+  },
+  {
+    "id": 58,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Kuala Lumpur?",
+    "opciones": [
+      "Nueva Zelanda",
+      "Malasia",
+      "Dinamarca",
+      "Corea del Sur"
+    ],
+    "correcta": "Malasia",
+    "explicacion": "Kuala Lumpur es la capital de Malasia."
+  },
+  {
+    "id": 59,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de India?",
+    "opciones": [
+      "Manila",
+      "Hanói",
+      "Estocolmo",
+      "Nueva Delhi"
+    ],
+    "correcta": "Nueva Delhi",
+    "explicacion": "Nueva Delhi es la capital de India."
+  },
+  {
+    "id": 60,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Nueva Delhi?",
+    "opciones": [
+      "Filipinas",
+      "India",
+      "Tailandia",
+      "Corea del Sur"
+    ],
+    "correcta": "India",
+    "explicacion": "Nueva Delhi es la capital de India."
+  },
+  {
+    "id": 61,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Pakistán?",
+    "opciones": [
+      "Oslo",
+      "Islamabad",
+      "Copenhague",
+      "Bangkok"
+    ],
+    "correcta": "Islamabad",
+    "explicacion": "Islamabad es la capital de Pakistán."
+  },
+  {
+    "id": 62,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Islamabad?",
+    "opciones": [
+      "Kenia",
+      "Finlandia",
+      "Pakistán",
+      "Nueva Zelanda"
+    ],
+    "correcta": "Pakistán",
+    "explicacion": "Islamabad es la capital de Pakistán."
+  },
+  {
+    "id": 63,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Noruega?",
+    "opciones": [
+      "Nueva Delhi",
+      "Estocolmo",
+      "Oslo",
+      "Varsovia"
+    ],
+    "correcta": "Oslo",
+    "explicacion": "Oslo es la capital de Noruega."
+  },
+  {
+    "id": 64,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Oslo?",
+    "opciones": [
+      "Pakistán",
+      "Vietnam",
+      "Noruega",
+      "Finlandia"
+    ],
+    "correcta": "Noruega",
+    "explicacion": "Oslo es la capital de Noruega."
+  },
+  {
+    "id": 65,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Suecia?",
+    "opciones": [
+      "Oslo",
+      "Helsinki",
+      "Estocolmo",
+      "Viena"
+    ],
+    "correcta": "Estocolmo",
+    "explicacion": "Estocolmo es la capital de Suecia."
+  },
+  {
+    "id": 66,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Estocolmo?",
+    "opciones": [
+      "Tailandia",
+      "Malasia",
+      "Turquía",
+      "Suecia"
+    ],
+    "correcta": "Suecia",
+    "explicacion": "Estocolmo es la capital de Suecia."
+  },
+  {
+    "id": 67,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Finlandia?",
+    "opciones": [
+      "Islamabad",
+      "Copenhague",
+      "Oslo",
+      "Helsinki"
+    ],
+    "correcta": "Helsinki",
+    "explicacion": "Helsinki es la capital de Finlandia."
+  },
+  {
+    "id": 68,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Helsinki?",
+    "opciones": [
+      "Malasia",
+      "Dinamarca",
+      "Nueva Zelanda",
+      "Finlandia"
+    ],
+    "correcta": "Finlandia",
+    "explicacion": "Helsinki es la capital de Finlandia."
+  },
+  {
+    "id": 69,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Dinamarca?",
+    "opciones": [
+      "Copenhague",
+      "Oslo",
+      "Rabat",
+      "Helsinki"
+    ],
+    "correcta": "Copenhague",
+    "explicacion": "Copenhague es la capital de Dinamarca."
+  },
+  {
+    "id": 70,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Copenhague?",
+    "opciones": [
+      "Dinamarca",
+      "Kenia",
+      "Austria",
+      "India"
+    ],
+    "correcta": "Dinamarca",
+    "explicacion": "Copenhague es la capital de Dinamarca."
+  },
+  {
+    "id": 71,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Polonia?",
+    "opciones": [
+      "Estocolmo",
+      "Nueva Delhi",
+      "Varsovia",
+      "Islamabad"
+    ],
+    "correcta": "Varsovia",
+    "explicacion": "Varsovia es la capital de Polonia."
+  },
+  {
+    "id": 72,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Varsovia?",
+    "opciones": [
+      "Suecia",
+      "Polonia",
+      "Tailandia",
+      "India"
+    ],
+    "correcta": "Polonia",
+    "explicacion": "Varsovia es la capital de Polonia."
+  },
+  {
+    "id": 73,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Hungría?",
+    "opciones": [
+      "Budapest",
+      "Nueva Delhi",
+      "Ankara",
+      "Hanói"
+    ],
+    "correcta": "Budapest",
+    "explicacion": "Budapest es la capital de Hungría."
+  },
+  {
+    "id": 74,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Budapest?",
+    "opciones": [
+      "Hungría",
+      "Irlanda",
+      "Turquía",
+      "Dinamarca"
+    ],
+    "correcta": "Hungría",
+    "explicacion": "Budapest es la capital de Hungría."
+  },
+  {
+    "id": 75,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Austria?",
+    "opciones": [
+      "Bangkok",
+      "Nueva Delhi",
+      "Viena",
+      "Rabat"
+    ],
+    "correcta": "Viena",
+    "explicacion": "Viena es la capital de Austria."
+  },
+  {
+    "id": 76,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Viena?",
+    "opciones": [
+      "Vietnam",
+      "Filipinas",
+      "Austria",
+      "India"
+    ],
+    "correcta": "Austria",
+    "explicacion": "Viena es la capital de Austria."
+  },
+  {
+    "id": 77,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Irlanda?",
+    "opciones": [
+      "Varsovia",
+      "Dublín",
+      "Manila",
+      "Rabat"
+    ],
+    "correcta": "Dublín",
+    "explicacion": "Dublín es la capital de Irlanda."
+  },
+  {
+    "id": 78,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Dublín?",
+    "opciones": [
+      "Turquía",
+      "Polonia",
+      "Irlanda",
+      "Suecia"
+    ],
+    "correcta": "Irlanda",
+    "explicacion": "Dublín es la capital de Irlanda."
+  },
+  {
+    "id": 79,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Turquía?",
+    "opciones": [
+      "Ankara",
+      "Manila",
+      "Helsinki",
+      "Nairobi"
+    ],
+    "correcta": "Ankara",
+    "explicacion": "Ankara es la capital de Turquía."
+  },
+  {
+    "id": 80,
+    "grado": 2,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Ankara?",
+    "opciones": [
+      "Austria",
+      "Filipinas",
+      "Nueva Zelanda",
+      "Turquía"
+    ],
+    "correcta": "Turquía",
+    "explicacion": "Ankara es la capital de Turquía."
+  },
+  {
+    "id": 81,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Mongolia?",
+    "opciones": [
+      "Ulán Bator",
+      "Lilongüe",
+      "Porto Novo",
+      "Nukualofa"
+    ],
+    "correcta": "Ulán Bator",
+    "explicacion": "Ulán Bator es la capital de Mongolia."
+  },
+  {
+    "id": 82,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Ulán Bator?",
+    "opciones": [
+      "Mongolia",
+      "Malaui",
+      "Mauritania",
+      "Laos"
+    ],
+    "correcta": "Mongolia",
+    "explicacion": "Ulán Bator es la capital de Mongolia."
+  },
+  {
+    "id": 83,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Kirguistán?",
+    "opciones": [
+      "Ngerulmud",
+      "Biskek",
+      "Funafuti",
+      "Porto Novo"
+    ],
+    "correcta": "Biskek",
+    "explicacion": "Biskek es la capital de Kirguistán."
+  },
+  {
+    "id": 84,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Biskek?",
+    "opciones": [
+      "Uzbekistán",
+      "Tuvalu",
+      "Kirguistán",
+      "Malaui"
+    ],
+    "correcta": "Kirguistán",
+    "explicacion": "Biskek es la capital de Kirguistán."
+  },
+  {
+    "id": 85,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Tayikistán?",
+    "opciones": [
+      "Taskent",
+      "Asmara",
+      "Dusambé",
+      "Nukualofa"
+    ],
+    "correcta": "Dusambé",
+    "explicacion": "Dusambé es la capital de Tayikistán."
+  },
+  {
+    "id": 86,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Dusambé?",
+    "opciones": [
+      "Brunéi",
+      "Bután",
+      "Comoras",
+      "Tayikistán"
+    ],
+    "correcta": "Tayikistán",
+    "explicacion": "Dusambé es la capital de Tayikistán."
+  },
+  {
+    "id": 87,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Uzbekistán?",
+    "opciones": [
+      "Nukualofa",
+      "Nuakchot",
+      "Taskent",
+      "Lilongüe"
+    ],
+    "correcta": "Taskent",
+    "explicacion": "Taskent es la capital de Uzbekistán."
+  },
+  {
+    "id": 88,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Taskent?",
+    "opciones": [
+      "Comoras",
+      "Uzbekistán",
+      "Lesoto",
+      "Mongolia"
+    ],
+    "correcta": "Uzbekistán",
+    "explicacion": "Taskent es la capital de Uzbekistán."
+  },
+  {
+    "id": 89,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Turkmenistán?",
+    "opciones": [
+      "Apia",
+      "Asjabad",
+      "Port Vila",
+      "Moroni"
+    ],
+    "correcta": "Asjabad",
+    "explicacion": "Asjabad es la capital de Turkmenistán."
+  },
+  {
+    "id": 90,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Asjabad?",
+    "opciones": [
+      "Palaos",
+      "Turkmenistán",
+      "Burundi",
+      "Tuvalu"
+    ],
+    "correcta": "Turkmenistán",
+    "explicacion": "Asjabad es la capital de Turkmenistán."
+  },
+  {
+    "id": 91,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Bután?",
+    "opciones": [
+      "Nukualofa",
+      "Timbu",
+      "Asmara",
+      "Moroni"
+    ],
+    "correcta": "Timbu",
+    "explicacion": "Timbu es la capital de Bután."
+  },
+  {
+    "id": 92,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Timbu?",
+    "opciones": [
+      "Mongolia",
+      "Mauritania",
+      "Comoras",
+      "Bután"
+    ],
+    "correcta": "Bután",
+    "explicacion": "Timbu es la capital de Bután."
+  },
+  {
+    "id": 93,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Laos?",
+    "opciones": [
+      "Timbu",
+      "Lilongüe",
+      "Asjabad",
+      "Vientián"
+    ],
+    "correcta": "Vientián",
+    "explicacion": "Vientián es la capital de Laos."
+  },
+  {
+    "id": 94,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Vientián?",
+    "opciones": [
+      "Laos",
+      "Malaui",
+      "Tonga",
+      "Brunéi"
+    ],
+    "correcta": "Laos",
+    "explicacion": "Vientián es la capital de Laos."
+  },
+  {
+    "id": 95,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Brunéi?",
+    "opciones": [
+      "Maseru",
+      "Asmara",
+      "Funafuti",
+      "Bandar Seri Begawan"
+    ],
+    "correcta": "Bandar Seri Begawan",
+    "explicacion": "Bandar Seri Begawan es la capital de Brunéi."
+  },
+  {
+    "id": 96,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Bandar Seri Begawan?",
+    "opciones": [
+      "Samoa",
+      "Brunéi",
+      "Kirguistán",
+      "Mauritania"
+    ],
+    "correcta": "Brunéi",
+    "explicacion": "Bandar Seri Begawan es la capital de Brunéi."
+  },
+  {
+    "id": 97,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Palaos?",
+    "opciones": [
+      "Bandar Seri Begawan",
+      "Ulán Bator",
+      "Ngerulmud",
+      "Biskek"
+    ],
+    "correcta": "Ngerulmud",
+    "explicacion": "Ngerulmud es la capital de Palaos."
+  },
+  {
+    "id": 98,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Ngerulmud?",
+    "opciones": [
+      "Brunéi",
+      "Burundi",
+      "Turkmenistán",
+      "Palaos"
+    ],
+    "correcta": "Palaos",
+    "explicacion": "Ngerulmud es la capital de Palaos."
+  },
+  {
+    "id": 99,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Tuvalu?",
+    "opciones": [
+      "Apia",
+      "Funafuti",
+      "Ngerulmud",
+      "Lilongüe"
+    ],
+    "correcta": "Funafuti",
+    "explicacion": "Funafuti es la capital de Tuvalu."
+  },
+  {
+    "id": 100,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Funafuti?",
+    "opciones": [
+      "Uzbekistán",
+      "Vanuatu",
+      "Bután",
+      "Tuvalu"
+    ],
+    "correcta": "Tuvalu",
+    "explicacion": "Funafuti es la capital de Tuvalu."
+  },
+  {
+    "id": 101,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Vanuatu?",
+    "opciones": [
+      "Vientián",
+      "Dusambé",
+      "Port Vila",
+      "Moroni"
+    ],
+    "correcta": "Port Vila",
+    "explicacion": "Port Vila es la capital de Vanuatu."
+  },
+  {
+    "id": 102,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Port Vila?",
+    "opciones": [
+      "Vanuatu",
+      "Uzbekistán",
+      "Kirguistán",
+      "Samoa"
+    ],
+    "correcta": "Vanuatu",
+    "explicacion": "Port Vila es la capital de Vanuatu."
+  },
+  {
+    "id": 103,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Tonga?",
+    "opciones": [
+      "Port Vila",
+      "Porto Novo",
+      "Dusambé",
+      "Nukualofa"
+    ],
+    "correcta": "Nukualofa",
+    "explicacion": "Nukualofa es la capital de Tonga."
+  },
+  {
+    "id": 104,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Nukualofa?",
+    "opciones": [
+      "Uzbekistán",
+      "Tonga",
+      "Lesoto",
+      "Samoa"
+    ],
+    "correcta": "Tonga",
+    "explicacion": "Nukualofa es la capital de Tonga."
+  },
+  {
+    "id": 105,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Samoa?",
+    "opciones": [
+      "Apia",
+      "Maseru",
+      "Porto Novo",
+      "Timbu"
+    ],
+    "correcta": "Apia",
+    "explicacion": "Apia es la capital de Samoa."
+  },
+  {
+    "id": 106,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Apia?",
+    "opciones": [
+      "Malaui",
+      "Palaos",
+      "Samoa",
+      "Lesoto"
+    ],
+    "correcta": "Samoa",
+    "explicacion": "Apia es la capital de Samoa."
+  },
+  {
+    "id": 107,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Comoras?",
+    "opciones": [
+      "Moroni",
+      "Ngerulmud",
+      "Lilongüe",
+      "Bandar Seri Begawan"
+    ],
+    "correcta": "Moroni",
+    "explicacion": "Moroni es la capital de Comoras."
+  },
+  {
+    "id": 108,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Moroni?",
+    "opciones": [
+      "Burundi",
+      "Vanuatu",
+      "Comoras",
+      "Mongolia"
+    ],
+    "correcta": "Comoras",
+    "explicacion": "Moroni es la capital de Comoras."
+  },
+  {
+    "id": 109,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Lesoto?",
+    "opciones": [
+      "Maseru",
+      "Ngerulmud",
+      "Vientián",
+      "Nukualofa"
+    ],
+    "correcta": "Maseru",
+    "explicacion": "Maseru es la capital de Lesoto."
+  },
+  {
+    "id": 110,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Maseru?",
+    "opciones": [
+      "Benín",
+      "Mongolia",
+      "Lesoto",
+      "Mauritania"
+    ],
+    "correcta": "Lesoto",
+    "explicacion": "Maseru es la capital de Lesoto."
+  },
+  {
+    "id": 111,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Malaui?",
+    "opciones": [
+      "Lilongüe",
+      "Moroni",
+      "Gitega",
+      "Bandar Seri Begawan"
+    ],
+    "correcta": "Lilongüe",
+    "explicacion": "Lilongüe es la capital de Malaui."
+  },
+  {
+    "id": 112,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Lilongüe?",
+    "opciones": [
+      "Tayikistán",
+      "Lesoto",
+      "Malaui",
+      "Mongolia"
+    ],
+    "correcta": "Malaui",
+    "explicacion": "Lilongüe es la capital de Malaui."
+  },
+  {
+    "id": 113,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Burundi?",
+    "opciones": [
+      "Gitega",
+      "Bandar Seri Begawan",
+      "Funafuti",
+      "Nukualofa"
+    ],
+    "correcta": "Gitega",
+    "explicacion": "Gitega es la capital de Burundi."
+  },
+  {
+    "id": 114,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Gitega?",
+    "opciones": [
+      "Burundi",
+      "Comoras",
+      "Vanuatu",
+      "Mauritania"
+    ],
+    "correcta": "Burundi",
+    "explicacion": "Gitega es la capital de Burundi."
+  },
+  {
+    "id": 115,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Benín?",
+    "opciones": [
+      "Asmara",
+      "Funafuti",
+      "Porto Novo",
+      "Ngerulmud"
+    ],
+    "correcta": "Porto Novo",
+    "explicacion": "Porto Novo es la capital de Benín."
+  },
+  {
+    "id": 116,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Porto Novo?",
+    "opciones": [
+      "Uzbekistán",
+      "Bután",
+      "Benín",
+      "Vanuatu"
+    ],
+    "correcta": "Benín",
+    "explicacion": "Porto Novo es la capital de Benín."
+  },
+  {
+    "id": 117,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Mauritania?",
+    "opciones": [
+      "Gitega",
+      "Ngerulmud",
+      "Funafuti",
+      "Nuakchot"
+    ],
+    "correcta": "Nuakchot",
+    "explicacion": "Nuakchot es la capital de Mauritania."
+  },
+  {
+    "id": 118,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Nuakchot?",
+    "opciones": [
+      "Brunéi",
+      "Bután",
+      "Mauritania",
+      "Tonga"
+    ],
+    "correcta": "Mauritania",
+    "explicacion": "Nuakchot es la capital de Mauritania."
+  },
+  {
+    "id": 119,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿Cuál es la capital de Eritrea?",
+    "opciones": [
+      "Ngerulmud",
+      "Asmara",
+      "Porto Novo",
+      "Biskek"
+    ],
+    "correcta": "Asmara",
+    "explicacion": "Asmara es la capital de Eritrea."
+  },
+  {
+    "id": 120,
+    "grado": 3,
+    "categoria": "Capitales",
+    "pregunta": "¿De qué país es capital Asmara?",
+    "opciones": [
+      "Eritrea",
+      "Mongolia",
+      "Malaui",
+      "Uzbekistán"
+    ],
+    "correcta": "Eritrea",
+    "explicacion": "Asmara es la capital de Eritrea."
+  }
+]

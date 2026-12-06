@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>Geografía Mundial v4.1</title>
+        <title>Geografía Mundial v4.3</title>
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
         <link rel="stylesheet" href="style.css">
     <script type="text/javascript">
@@ -57,7 +57,12 @@
                     <img id="imagen-lugar" alt="Lugar emblemático que debes localizar" width="600" height="400">
                 </div>
                 <p id="limit"></p>
-                <div id="map"></div>
+                <div id="mapa-marco">
+                    <div id="map"></div>
+                    <input id="mapa-norte" class="mapa-barra" type="range" min="-80" max="80" step="1" value="15" aria-label="Desplazar mapa de sur a norte">
+                    <input id="mapa-este" class="mapa-barra" type="range" min="-180" max="180" step="1" value="-85" aria-label="Desplazar mapa de oeste a este">
+                </div>
+                <div id="panel-opciones" hidden><div id="opciones"></div></div>
                 <div id="feedback" aria-live="polite">Cargando mapa...</div>
                 <div class="actions">
                     <button id="next" disabled>Siguiente pregunta</button>
