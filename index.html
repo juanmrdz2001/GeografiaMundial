@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>Geografía Mundial v4.3</title>
+        <title>Geografía Mundial v4.6</title>
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
         <link rel="stylesheet" href="style.css">
     <script type="text/javascript">
@@ -31,9 +31,12 @@
 </script>
 
             <section class="ranking-panel">
+                <div class="ranking-controles">
                 <label for="jugador">Nombre o apodo público:</label>
                 <input id="jugador" maxlength="30" autocomplete="off" placeholder="Tu apodo">
                 <button id="ver-ranking" type="button">🏆 Ranking mundial</button>
+                <div id="reloj" hidden aria-label="Tiempo restante"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" class="reloj-base"/><circle id="reloj-arco" cx="22" cy="22" r="19" pathLength="100" transform="rotate(-90 22 22)"/></svg><span id="reloj-numero">10</span></div>
+                </div>
                 <p id="estado-ranking" role="status">Escribe tu apodo para participar.</p>
                 <button id="reintentar-ranking" hidden type="button">Reintentar guardar</button>
                 <div id="tabla-ranking" hidden>
@@ -48,7 +51,7 @@
                     <span id="level">Cargando...</span>
                     <span id="round"></span>
                     <div class="vidas-contenedor">
-                        <span id="lives">❤️❤️❤️</span>
+                        <span id="lives">❤️ 3</span>
                     </div>
                     <span id="score">0 puntos</span>
                 </div>
@@ -71,6 +74,33 @@
             </section>
             <footer>Necesitas internet para cargar el mapa y los datos del juego desde localhost o GitHub Pages. El récord local se guarda en este navegador. El ranking publica tu apodo y puntuación.</footer>
         </main>
+        <dialog id="bienvenida" aria-labelledby="bienvenida-titulo">
+            <h2 id="bienvenida-titulo">🌎 ¡Antes de comenzar!</h2>
+            <svg viewBox="0 0 320 170" role="img" aria-label="Ejemplo: punto verde en el centro del país y punto rojo en la capital">
+                <path d="M85 20 L155 28 L195 15 L242 45 L230 80 L252 105 L215 145 L160 157 L110 145 L70 120 L80 75 L55 45 Z" fill="#8dbb80" stroke="#d6edcc" stroke-width="2"/>
+                <circle cx="153" cy="85" r="22" fill="#22c55e" opacity=".35"/>
+                <circle cx="153" cy="85" r="9" fill="#168c42" stroke="white" stroke-width="2"/>
+                <path d="M148 85 L152 89 L158 81" fill="none" stroke="white" stroke-width="2"/>
+                <text x="168" y="79" fill="#123b24" font-size="13" font-weight="bold">Centro</text>
+                <circle cx="100" cy="120" r="8" fill="#c52c39" stroke="white" stroke-width="2"/>
+                <path d="M96 116 L104 124 M104 116 L96 124" stroke="white" stroke-width="2"/>
+                <text x="111" y="124" fill="#64151b" font-size="13" font-weight="bold">Capital</text>
+            </svg>
+            <p>Cuando debas localizar un país, selecciona aproximadamente <strong>el centro de su territorio, no su capital.</strong></p>
+            <p>Si la pregunta pide localizar una capital o ciudad, señala la ciudad correspondiente.</p>
+            <p><strong>⚡ ¡Entre más rápido respondas correctamente, más puntos extras recibirás!</strong></p>
+            <p>Tienes 10 segundos para responder; al agotarse el tiempo, pierdes una vida.</p>
+            <p class="bienvenida-consejo">¡Cuanto más cerca estés de la ubicación correcta, más puntos conseguirás!</p>
+            <button id="comenzar-juego" type="button" autofocus>¡Entendido, comenzar a jugar!</button>
+        </dialog>
+        <dialog id="resumen-etapa" aria-labelledby="resumen-titulo">
+            <h2 id="resumen-titulo"></h2>
+            <div class="resumen-fila"><span>Aciertos</span><strong id="resumen-aciertos"></strong></div>
+            <div class="resumen-fila"><span>Bonificación</span><strong class="resumen-premio">+500 pts</strong></div>
+            <div class="resumen-fila"><span>Vida extra</span><strong class="resumen-premio">+1 ❤️</strong></div>
+            <div class="resumen-fila resumen-total"><strong id="resumen-vidas"></strong><strong id="resumen-puntos"></strong></div>
+            <button id="continuar-etapa" type="button" autofocus>Continuar</button>
+        </dialog>
         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
         <script type="module" src="app.js"></script>
     </body>

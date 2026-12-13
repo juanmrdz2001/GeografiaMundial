@@ -443,3 +443,43 @@ footer { text-align: center; padding: 18px; font-size: .85rem; }
   .ranking-panel input { font-size: 16px; }
   #tabla-ranking th, #tabla-ranking td { padding: 5px; font-size: 12px; }
 }
+
+
+/* Versión 4.4: instrucciones de bienvenida */
+#bienvenida { width: min(460px, calc(100% - 24px)); max-height: 90vh; max-height: 90dvh; overflow-y: auto; padding: 22px; background: #182644; color: #eef5ff; border: 1px solid #53647e; border-radius: 18px; text-align: center; box-shadow: 0 16px 60px #0008; }
+#bienvenida::backdrop { background: rgba(5, 12, 28, .82); }
+#bienvenida h2 { margin: 0 0 8px; color: #ffd43b; }
+#bienvenida svg { display: block; width: 100%; max-height: 160px; margin: auto; }
+#bienvenida p { line-height: 1.45; margin: 10px 0; }
+#bienvenida .bienvenida-consejo { color: #ffd43b; font-weight: 700; }
+#comenzar-juego { width: 100%; min-height: 48px; margin-top: 8px; font-size: 16px; }
+@media (max-width: 600px) { #bienvenida { padding: 16px; font-size: 15px; } }
+
+/* Cronómetro flotante v4.5 */
+#reloj {position:fixed;top:max(8px,env(safe-area-inset-top));right:max(18px,calc((100% - 1200px) / 2 + 18px),env(safe-area-inset-right));width:55px;height:55px;z-index:2000;pointer-events:none;background:#182644;border-radius:50%;color:#fff;display:grid;place-items:center;box-shadow:0 2px 8px #0005;font-weight:700;font-size:23px;line-height:1;}
+#reloj svg {position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-width:3;}
+.reloj-base {stroke:#344765;}
+#reloj-arco {stroke:#22c55e;stroke-dasharray:100;stroke-linecap:round;}
+#reloj[data-color="amarillo"] #reloj-arco {stroke:#eab308;}
+#reloj[data-color="rojo"] #reloj-arco {stroke:#ef4444;}
+#reloj[data-color="rojo"] {animation:reloj-pulso 1s infinite;}
+@keyframes reloj-pulso {50% {opacity:.65;}}
+@media(prefers-reduced-motion:reduce){#reloj {animation:none!important;}}
+#feedback {font-size:clamp(12px,2.8vw,16px);}
+
+/* Cronómetro junto al ranking */
+.ranking-controles { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px; }
+#reloj { position:relative; top:auto; right:auto; flex:0 0 55px; }
+@media (max-width:760px), (pointer:coarse) and (max-width:1000px) {
+  .ranking-controles { padding-right:58px; }
+  #reloj { position:fixed; top:max(8px,env(safe-area-inset-top)); right:max(8px,env(safe-area-inset-right)); }
+}
+
+/* v4.6: resumen compacto de etapa */
+#resumen-etapa { box-sizing:border-box; width:min(280px,calc(100% - 24px)); margin:auto; padding:14px; color:#eef5ff; background:#182644; border:1px solid #53647e; border-radius:14px; box-shadow:0 16px 60px #0008; }
+#resumen-etapa::backdrop { background:#050c1cd9; }
+#resumen-titulo { font-size:17px; color:#4ade80; text-align:center; margin:0 0 10px; }
+.resumen-fila { display:flex; justify-content:space-between; gap:8px; font-size:14px; padding:5px 0; }
+.resumen-premio { color:#4ade80; }
+.resumen-total { border-top:1px solid #53647e; margin-top:6px; padding-top:10px; }
+#continuar-etapa { width:100%; margin-top:8px; padding:9px; font-size:14px; background:#2455ff; color:white; }

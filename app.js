@@ -3,13 +3,15 @@ import { guardarResultado, consultarRanking } from './firebase.js';
 
 // GEOGRAFÍA MUNDIAL — DESAFÍO MUNDIAL
 
-// Cada etapa contiene 3 preguntas fáciles, 2 intermedias y 1 difícil.
+// Cada etapa contiene 10 preguntas: 6 de ubicación, bandera, imagen, cultura y ciudad.
 
 // Requiere paises.json junto a index.html, style.css y app.js.
 
 const $ = id => document.getElementById(id);
 
-const SECUENCIA = [1, 1, 1, 2, 2, 3];
+const SECUENCIA = [1, 1, 1, 2, 2, 3, 1, 1, 2, 2];
+const TIPOS = ["Fácil", "Fácil", "Fácil", "Intermedia", "Intermedia", "Difícil", "Bandera", "Imagen", "Cultura", "Ciudad"];
+let aciertosInicioEtapa = 0;
 
 const LIMITES = {
 
@@ -18,6 +20,8 @@ const LIMITES = {
     capital: { 1: 800, 2: 500, 3: 300 }
 
 };
+
+function gradoPregunta() { return pregunta < 6 ? SECUENCIA[pregunta] : 1 + ((etapa - 1) % 3); }
 
 const NOMBRES = { 1: 'Fácil', 2: 'Intermedia', 3: 'Difícil' };
 
@@ -116,6 +120,55 @@ let lugares = {};
 let cuestionario = [];
 let usadas = new Set();
 let multiple = null;
+let ciudades = [], ciudadActual = null, ciudadesUsadas = new Set();
+let reloj = null, inicioReloj = null;
+const DURACION = 10000;
+function pintarReloj(ms) {
+    const segundos = Math.ceil(Math.max(0, ms) / 1000);
+    $('reloj-numero').textContent = segundos;
+    $('reloj').dataset.color = segundos >= 6 ? 'verde' : segundos >= 4 ? 'amarillo' : 'rojo';
+    $('reloj-arco').style.strokeDashoffset = 100 * (1 - Math.max(0, ms) / DURACION);
+}
+function detenerReloj() { clearInterval(reloj); reloj = null; }
+function iniciarReloj() {
+    detenerReloj(); inicioReloj = performance.now(); $('reloj').hidden = false;
+    pintarReloj(DURACION);
+    reloj = setInterval(() => {
+        const restante = DURACION - (performance.now() - inicioReloj);
+        pintarReloj(restante);
+        if (restante <= 0) agotarTiempo();
+    }, 50);
+}
+function tiempoRespuesta() {
+    if (inicioReloj === null) return null;
+    const ms = performance.now() - inicioReloj;
+    if (ms >= DURACION) { agotarTiempo(); return null; }
+    detenerReloj(); pintarReloj(DURACION - ms);
+    return { segundos: Math.floor(ms / 1000), bono: ms < 4000 ? 100 : ms < 7000 ? 50 : 0 };
+}
+function agotarTiempo() {
+    if (respondida || terminado || bienvenida.open) return;
+    detenerReloj(); pintarReloj(0); respondida = true; vidas--;
+    let solucion;
+    if (multiple) {
+        solucion = multiple.correcta;
+        for (const b of $('opciones').children) { b.disabled = true; if (b.dataset.opcion === solucion) b.classList.add('correcta'); }
+    } else {
+        const pais = !ciudadActual && (preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo || modo === 'pais');
+        const lat = ciudadActual ? ciudadActual.lat : pais ? actual.latPais : actual.latCapital;
+        const lon = ciudadActual ? ciudadActual.lon : pais ? actual.lonPais : actual.lonCapital;
+        solucion = ciudadActual ? `${ciudadActual.ciudad}, ${ciudadActual.pais}` : pais ? actual.pais : `${actual.capital}, ${actual.pais}`;
+        const destino = [lat, longitudCercana(lon, map.getCenter().lng)];
+        marcas.push(L.circleMarker(destino, {radius:9,color:'#12a150',fillOpacity:1}).addTo(map).bindPopup(solucion));
+        map.setView(destino, map.getZoom());
+    }
+    const mensaje = `⏱ Tiempo agotado · −1 vida · Respuesta: ${solucion}`;
+    actualizarMarcadores(); actualizarProgreso(pregunta + 1);
+    if (!vidas) { finalizar('¡Fin de la partida!'); if (multiple) $('panel-opciones').hidden = false; }
+    else $('next').disabled = false;
+    $('feedback').textContent = mensaje;
+}
+
 function mostrarMultiple(grado) {
     const disponibles = cuestionario.filter(q => q.grado === grado && !usadas.has(q.id));
     if (!disponibles.length) return false;
@@ -128,7 +181,7 @@ function mostrarMultiple(grado) {
     $('mapa-marco').hidden = true;
     $('panel-opciones').hidden = false;
     $('level').textContent = `Etapa ${etapa}: Cultura geográfica`;
-    $('round').textContent = `Pregunta ${pregunta + 1}/6 · ${NOMBRES[grado]}`;
+    $('round').textContent = `Pregunta ${pregunta + 1}/10 · ${NOMBRES[grado]}`;
     actualizarMarcadores();
     actualizarProgreso();
     $('question').textContent = multiple.pregunta;
@@ -146,17 +199,18 @@ function mostrarMultiple(grado) {
     return true;
 }
 function responderMultiple(opcion, boton) {
-    if (!multiple || respondida || terminado) return;
+    if (bienvenida.open || !multiple || respondida || terminado) return;
+    const tiempo = tiempoRespuesta(); if (!tiempo) return;
     respondida = true;
     const acierto = opcion === multiple.correcta;
-    const ganados = acierto ? ({ 1: 500, 2: 750, 3: 1000 })[SECUENCIA[pregunta]] : 0;
-    if (acierto) { puntos += ganados; aciertos++; } else vidas--;
+    const ganados = acierto ? ({ 1: 500, 2: 750, 3: 1000 })[gradoPregunta()] : 0;
+    if (acierto) { puntos += ganados + tiempo.bono; aciertos++; } else vidas--;
     for (const b of $('opciones').children) {
         b.disabled = true;
         if (b.dataset.opcion === multiple.correcta) b.classList.add('correcta');
         else if (b === boton) b.classList.add('incorrecta');
     }
-    const mensaje = (acierto ? `✅ ¡Correcto! +${ganados.toLocaleString('es-MX')} puntos. ` : '❌ Pierdes una vida. Respuesta: ' + multiple.correcta + '. ') + multiple.explicacion;
+    const mensaje = (acierto ? `✅ Correcto · ${ganados} pts + ${tiempo.bono} bono (${tiempo.segundos} s) = ${ganados + tiempo.bono} pts · ` : '❌ Pierdes una vida. Respuesta: ' + multiple.correcta + '. ') + multiple.explicacion;
     $('feedback').textContent = mensaje;
     guardarRecord();
     actualizarMarcadores();
@@ -175,13 +229,11 @@ function descripcionLugar(p) {
 const isoPais = p => String(p.iso || '').toLowerCase();
 
 function tomarPaisFoto(grado) {
-    // Conserva la dificultad y evita repetir países de la bolsa.
-    const candidatos = bolsas[grado].filter(p => lugares[isoPais(p)]?.length > 0);
-    if (!candidatos.length) return null;
-    const elegido = candidatos[Math.floor(Math.random() * candidatos.length)];
-    bolsas[grado].splice(bolsas[grado].indexOf(elegido), 1);
-    const opciones = lugares[isoPais(elegido)];
-    lugarActual = opciones[Math.floor(Math.random() * opciones.length)];
+    const todos = paises.filter(p => lugares[isoPais(p)]?.length > 0);
+    const preferidos = todos.filter(p => p.grado === grado);
+    const elegido = mezclar(preferidos.length ? preferidos : todos)[0];
+    if (!elegido) return null;
+    lugarActual = mezclar(lugares[isoPais(elegido)])[0];
     return elegido;
 }
 
@@ -343,15 +395,15 @@ function crearProgreso() {
 
 function actualizarProgreso(completadas = pregunta) {
 
-    $('progreso-titulo').textContent = `Etapa ${etapa} · ${completadas} de 6 preguntas`;
+    $('progreso-titulo').textContent = `Etapa ${etapa} · ${completadas} de 10 preguntas`;
 
-    $('progreso-relleno').style.width = `${(completadas / 6) * 100}%`;
+    $('progreso-relleno').style.width = `${(completadas / 10) * 100}%`;
 
     $('progreso-pasos').textContent = SECUENCIA.map((grado, i) => {
 
         const simbolo = i < completadas ? '✓' : i === completadas ? '●' : '○';
 
-        return `${simbolo} ${NOMBRES[grado]}`;
+        return `${simbolo} ${TIPOS[i]}`;
 
     }).join('  ·  ');
 
@@ -415,7 +467,7 @@ function actualizarRecord() {
 
 function actualizarMarcadores() {
 
-    $('lives').textContent = '❤️'.repeat(vidas) + '🖤'.repeat(MAX_VIDAS - vidas);
+    $('lives').textContent = `❤️ ${vidas}`;
 
     $('score').textContent = `${puntos.toLocaleString('es-MX')} puntos`;
 
@@ -480,6 +532,7 @@ function mostrarBandera() {
 }
 
 function mostrarPregunta() {
+    detenerReloj(); inicioReloj = null; ciudadActual = null;
 
     limpiarMarcas();
 
@@ -487,20 +540,25 @@ function mostrarPregunta() {
 
     $('next').disabled = true;
 
-    const grado = SECUENCIA[pregunta];
+    const grado = gradoPregunta();
 
     preguntasTotales++;
-    const posicionCiclo = (preguntasTotales - 1) % 10 + 1;
+    const posicionCiclo = pregunta + 1;
     preguntaFotoRespaldo = false;
     lugarActual = null;
     multiple = null;
     $('panel-opciones').hidden = true;
     $('mapa-marco').hidden = false;
-    if (posicionCiclo === 10 && mostrarMultiple(grado)) return;
+    if (posicionCiclo === 9 && mostrarMultiple(grado)) { if (!bienvenida.open) iniciarReloj(); return; }
     map.invalidateSize();
-    const candidatoFoto = posicionCiclo === 9 ? tomarPaisFoto(grado) : null;
+    const candidatoFoto = posicionCiclo === 8 ? tomarPaisFoto(grado) : null;
     preguntaFoto = Boolean(candidatoFoto);
-    actual = candidatoFoto || tomarPais(grado);
+    if (posicionCiclo === 10) {
+        const disponibles = ciudades.filter(c => c.grado === grado && !ciudadesUsadas.has(c.id));
+        ciudadActual = mezclar(disponibles)[0] || null;
+        if (ciudadActual) ciudadesUsadas.add(ciudadActual.id);
+    }
+    actual = ciudadActual ? {pais:ciudadActual.pais, capital:ciudadActual.ciudad, latCapital:ciudadActual.lat, lonCapital:ciudadActual.lon} : candidatoFoto || tomarPais(grado);
 
     if (!actual) {
 
@@ -512,17 +570,17 @@ function mostrarPregunta() {
 
     preguntaBandera = posicionCiclo === 7;
 
-    preguntaCapitalTerritorio = posicionCiclo === 8;
+    preguntaCapitalTerritorio = false;
 
     $('level').textContent = `Etapa ${etapa}: ${modo === 'pais' ? 'Países' : 'Capitales'}`;
 
-    $('round').textContent = `Pregunta ${pregunta + 1}/6 · ${NOMBRES[grado]}`;
+    $('round').textContent = `Pregunta ${pregunta + 1}/10 · ${NOMBRES[grado]}`;
 
     actualizarMarcadores();
 
     actualizarProgreso();
 
-    $('question').textContent = preguntaFoto
+    $('question').textContent = ciudadActual ? `¿Dónde está ${ciudadActual.ciudad}, ${ciudadActual.pais}?` : preguntaFoto
         ? '¿En qué país se encuentra este lugar?'
         : preguntaBandera
 
@@ -543,15 +601,18 @@ function mostrarPregunta() {
 
     // Las preguntas de bandera buscan el país, incluso en etapas de capitales.
 
-    const limite = LIMITES[preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo ? 'pais' : modo][grado];
+    const limite = LIMITES[ciudadActual ? 'capital' : preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo ? 'pais' : modo][grado];
 
     $('limit').textContent = `Distancia máxima: ${limite.toLocaleString('es-MX')} km`;
 
     $('feedback').textContent = pantallaMovil.matches ? 'Toca el mapa para responder. Usa las barras o desliza para navegar.' : 'Haz clic sobre el mapa para responder.';
+    if (ciudadActual) $('level').textContent = `Etapa ${etapa}: Ciudades`;
+    if (!bienvenida.open) iniciarReloj();
 
 }
 
 function finalizar(mensaje) {
+    detenerReloj();
 
     terminado = true;
     $('panel-opciones').hidden = true;
@@ -578,13 +639,14 @@ function finalizar(mensaje) {
 
 function responder(evento) {
 
-    if (multiple || respondida || terminado || !actual) return;
+    if (bienvenida.open || multiple || respondida || terminado || !actual) return;
 
+    const tiempo = tiempoRespuesta(); if (!tiempo) return;
     respondida = true;
 
-    const grado = SECUENCIA[pregunta];
+    const grado = gradoPregunta();
 
-    const tipoUbicacion = (preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo) ? 'pais' : modo;
+    const tipoUbicacion = ciudadActual ? 'capital' : (preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo) ? 'pais' : modo;
 
     const limite = LIMITES[tipoUbicacion][grado];
 
@@ -602,7 +664,7 @@ function responder(evento) {
 
     const ganados = acierto ? Math.round(1000 * (1 - km / limite)) : 0;
 
-    puntos += ganados;
+    puntos += ganados + (acierto ? tiempo.bono : 0);
 
     if (acierto) aciertos++;
 
@@ -633,7 +695,7 @@ function responder(evento) {
 
     $('feedback').textContent = `${acierto ? '✅ ¡Acertaste!' : '❌ Demasiado lejos.'} ` +
 
-        `Error: ${km.toLocaleString('es-MX')} km. +${ganados} puntos.` +
+        ` ${km.toLocaleString('es-MX')} km · ${ganados} pts + ${acierto ? tiempo.bono : 0} bono (${tiempo.segundos} s) = ${ganados + (acierto ? tiempo.bono : 0)} pts.` +
 
         (acierto ? '' : ` Pierdes una vida. Ubicación correcta: ${tipoUbicacion === 'pais' ? actual.pais : actual.capital + ', ' + actual.pais}.`) +
 
@@ -663,72 +725,55 @@ function responder(evento) {
 
 }
 
-function avanzar() {
-
-    if (!respondida || terminado || vidas === 0) return;
-
-    pregunta++;
-
-    if (pregunta === SECUENCIA.length) {
-
-        etapasCompletadas++;
-
-        puntos += BONO_ETAPA;
-
-        guardarRecord();
-
-        let mensaje = `¡Etapa ${etapa} completada! +${BONO_ETAPA} puntos.`;
-
-        if (etapasCompletadas % 5 === 0 && vidas < MAX_VIDAS) {
-
-            vidas++;
-
-            mensaje += ' ¡Recuperaste una vida!';
-
-        }
-
-        etapa++;
-
-        pregunta = 0;
-
-        // Tras 12 etapas de países pasamos a las capitales.
-
-        // Son 36 países fáciles necesarios; nuestra base contiene 38.
-
-        if (etapa === 13 && modo === 'pais') {
-
-            modo = 'capital';
-
-            prepararBolsas();
-
-            mensaje += ' ¡Ahora comienzan las capitales!';
-
-        }
-
-        // La partida termina tras 12 etapas de países y 12 de capitales.
-
-        if (etapa > 24) {
-
-            finalizar('🏆 ¡Completaste el Desafío Mundial!');
-
-            return;
-
-        }
-
-        mostrarPregunta();
-
-        $('feedback').textContent = mensaje;
-
+const resumenEtapa = $('resumen-etapa');
+resumenEtapa.addEventListener('cancel', evento => evento.preventDefault());
+$('continuar-etapa').addEventListener('click', () => {
+    if (!resumenEtapa.open) return;
+    resumenEtapa.close();
+    if (etapa === 24) {
+        finalizar('🏆 ¡Completaste el Desafío Mundial!');
         return;
-
     }
-
+    etapa++;
+    pregunta = 0;
+    aciertosInicioEtapa = aciertos;
+    if (etapa === 13) { modo = 'capital'; prepararBolsas(); }
     mostrarPregunta();
+});
 
+function avanzar() {
+    if (!respondida || terminado || vidas === 0 || resumenEtapa.open) return;
+    if (pregunta === SECUENCIA.length - 1) {
+        detenerReloj();
+        etapasCompletadas++;
+        puntos += BONO_ETAPA;
+        vidas++;
+        guardarRecord();
+        actualizarMarcadores();
+        actualizarProgreso(10);
+        $('next').disabled = true;
+        $('resumen-titulo').textContent = `🏆 ¡Etapa ${etapa} completada!`;
+        $('resumen-aciertos').textContent = `${aciertos - aciertosInicioEtapa}/10`;
+        $('resumen-vidas').textContent = `❤️ ${vidas} vidas`;
+        $('resumen-puntos').textContent = `${puntos.toLocaleString('es-MX')} pts`;
+        $('continuar-etapa').textContent = etapa === 24 ? 'Ver resultado final' : `Continuar a etapa ${etapa + 1}`;
+        resumenEtapa.showModal();
+        return;
+    }
+    pregunta++;
+    mostrarPregunta();
 }
 
-function reiniciar() {
+const bienvenida = $('bienvenida');
+$('comenzar-juego').addEventListener('click', () => bienvenida.close());
+bienvenida.addEventListener('cancel', evento => evento.preventDefault());
+bienvenida.addEventListener('close', () => { map.invalidateSize({ pan: false }); if (!respondida && !terminado) iniciarReloj(); });
 
+function reiniciar() {
+    detenerReloj(); ciudadesUsadas.clear(); $('reloj').hidden = true;
+    if (!bienvenida.open) bienvenida.showModal();
+
+    aciertosInicioEtapa = 0;
     etapa = 1;
 
     pregunta = 0;
@@ -762,6 +807,7 @@ function reiniciar() {
 
     mostrarPregunta();
     vistaInicialMovil();
+    if (!bienvenida.open) bienvenida.showModal();
 
 }
 
@@ -836,6 +882,11 @@ async function iniciar() {
             const lista = await r.json();
             cuestionario = lista.filter(q => q && [1,2,3].includes(q.grado) && typeof q.pregunta === 'string' && Array.isArray(q.opciones) && q.opciones.length === 4 && new Set(q.opciones).size === 4 && q.opciones.includes(q.correcta) && typeof q.explicacion === 'string');
         } catch (error) { console.warn('No se pudo cargar preguntas.json:', error); }
+        try {
+            const r = await fetch('./ciudades.json', {cache:'no-store'});
+            if (!r.ok) throw new Error(`HTTP ${r.status}`);
+            ciudades = (await r.json()).filter(c => [1,2,3].includes(c.grado) && c.ciudad && c.pais && Number.isFinite(c.lat) && Number.isFinite(c.lon));
+        } catch (error) { console.warn('No se pudo cargar ciudades.json:', error); }
         reiniciar();
 
     } catch (error) {
