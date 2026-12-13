@@ -241,29 +241,29 @@
     "id": 18,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Edvard Munch?",
+    "pregunta": "¿En qué país actual nació Nayib Bukele?",
     "opciones": [
-      "Suecia",
-      "Noruega",
-      "Islandia",
-      "Dinamarca"
+      "Costa Rica",
+      "Arabia Saudita",
+      "España",
+      "El Salvador"
     ],
-    "correcta": "Noruega",
-    "explicacion": "Nació en Løten en 1863."
+    "correcta": "El Salvador",
+    "explicacion": "Nació en San Salvador en 1981."
   },
   {
     "id": 19,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació José Martí?",
+    "pregunta": "¿En qué país actual nació Ernesto Che Guevara?",
     "opciones": [
       "Cuba",
       "Guatemala",
-      "Costa Rica",
-      "Estados Unidos"
+      "Bolivia",
+      "Argentina"
     ],
-    "correcta": "Cuba",
-    "explicacion": "Nació en La Habana en 1853."
+    "correcta": "Bolivia",
+    "explicacion": "Nació en Rosario Argentina en 1928."
   },
   {
     "id": 20,
@@ -283,141 +283,141 @@
     "id": 21,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Hans Christian Andersen?",
+    "pregunta": "¿En qué país actual nació Karl Marx (Economista)?",
     "opciones": [
       "Noruega",
-      "Dinamarca",
+      "Alemania",
       "Finlandia",
       "Lituania"
     ],
-    "correcta": "Dinamarca",
-    "explicacion": "Nació en Odense en 1805."
+    "correcta": "Alemania",
+    "explicacion": "Nació en Tréveris Alemania en 1818."
   },
   {
     "id": 22,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Constantin Brâncuși?",
+    "pregunta": "¿En qué país actual nació Shohei Ohtani (Beisbolista)?",
     "opciones": [
-      "Eslovenia",
-      "Bulgaria",
-      "Polonia",
-      "Rumania"
+      "Japon",
+      "Corea Del Sur",
+      "Estados Unidos",
+      "China"
     ],
-    "correcta": "Rumania",
-    "explicacion": "Nació en Hobița en 1876."
+    "correcta": "Japon",
+    "explicacion": "Nació en Mizusawa Japon en 1994."
   },
   {
     "id": 23,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Jean Sibelius?",
+    "pregunta": "¿En qué país actual nació Nadia Comaneci (Gimnasta)?",
     "opciones": [
       "Noruega",
-      "Islandia",
+      "Rumania",
       "Finlandia",
       "Estonia"
     ],
-    "correcta": "Finlandia",
-    "explicacion": "Nació en Hämeenlinna."
+    "correcta": "Rumania",
+    "explicacion": "Nació en Onesti Rumania en 1961."
   },
   {
     "id": 24,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Wole Soyinka?",
+    "pregunta": "¿En qué país actual nació Magnus Carlsen (Ajedrecista)?",
     "opciones": [
-      "Guinea",
-      "Senegal",
-      "Nigeria",
-      "Malí"
+      "Noruega",
+      "Dinamarca",
+      "Australia",
+      "Reino Unido"
     ],
-    "correcta": "Nigeria",
-    "explicacion": "Nació en Abeokuta en 1934."
+    "correcta": "Noruega",
+    "explicacion": "Nació en Tonsberg Noruega en 1990."
   },
   {
     "id": 25,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Léopold Sédar Senghor?",
+    "pregunta": "¿En qué país actual nació Efren Reyes (Billarista)?",
     "opciones": [
-      "Nigeria",
-      "Senegal",
-      "Chad",
-      "República Democrática del Congo"
+      "Mexico",
+      "Colombia",
+      "Filipinas",
+      "España"
     ],
-    "correcta": "Senegal",
-    "explicacion": "Nació en Joal en 1906."
+    "correcta": "Filipinas",
+    "explicacion": "Nació en Pampanga Filipinas en 1954."
   },
   {
     "id": 26,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació el compositor Serguéi Prokófiev?",
+    "pregunta": "¿En qué país actual nació Muhammad Ali(Boxeador)?",
     "opciones": [
-      "Eslovenia",
-      "Ucrania",
-      "Polonia",
-      "Grecia"
+      "India",
+      "Estados Unidos",
+      "Francia",
+      "Nigeria"
     ],
-    "correcta": "Ucrania",
-    "explicacion": "Nació en Sontsivka, en el entonces Imperio ruso."
+    "correcta": "Estados Unidos",
+    "explicacion": "Nació en Louisville Kentucky Estados Unidos."
   },
   {
     "id": 27,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació James Joyce?",
+    "pregunta": "¿En qué país actual nació Novak Djokovic (Tenista)?",
     "opciones": [
       "Reino Unido",
-      "Mónaco",
+      "Serbia",
       "Irlanda",
       "Austria"
     ],
-    "correcta": "Irlanda",
-    "explicacion": "Nació en Dublín en 1882."
+    "correcta": "Serbia",
+    "explicacion": "Nació en Belgrado Serbia en 1987."
   },
   {
     "id": 28,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació el compositor Aram Jachaturián?",
+    "pregunta": "¿En qué país actual nació el Cantante Bono (Paul David Hewson)?",
     "opciones": [
       "Jordania",
-      "Omán",
-      "Irán",
-      "Georgia"
+      "Reino Unido",
+      "Irlanda",
+      "Australia"
     ],
-    "correcta": "Georgia",
-    "explicacion": "Nació en Tiflis en 1903."
+    "correcta": "Irlanda",
+    "explicacion": "Nació en Dublin Irlanda en 1960."
   },
   {
     "id": 29,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació el escritor Gibran Jalil Gibran?",
+    "pregunta": "¿En qué país actual nació el escritor Gabriel García Márquez?",
     "opciones": [
-      "Armenia",
-      "Turquía",
-      "Líbano",
-      "Georgia"
+      "Mexico",
+      "Panama",
+      "España",
+      "Colombia"
     ],
-    "correcta": "Líbano",
-    "explicacion": "Nació en Bisharri en 1883."
+    "correcta": "Colombia",
+    "explicacion": "Nació en Aracataca Colombia en 1927."
   },
   {
     "id": 30,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Halldór Laxness?",
+    "pregunta": "¿En qué país actual nació Lech Walesa?",
     "opciones": [
       "Dinamarca",
-      "Lituania",
+      "Polonia",
       "Islandia",
       "Noruega"
     ],
-    "correcta": "Islandia",
-    "explicacion": "Nació en Reikiavik en 1902."
+    "correcta": "Polonia",
+    "explicacion": "Nació en Popowo Polonia en 1943."
   },
   {
     "id": 31,
@@ -689,155 +689,29 @@
     "id": 50,
     "grado": 2,
     "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentra la antigua ciudad imperial de Huế?",
+    "pregunta": "¿En qué país fundo una dinastia Gengis Kan?",
     "opciones": [
       "Vietnam",
-      "Laos",
+      "Mongolia",
       "Camboya",
       "Singapur"
     ],
-    "correcta": "Vietnam",
-    "explicacion": "Fue sede de la dinastía Nguyễn."
+    "correcta": "Mongolia",
+    "explicacion": "Fue sede de la dinastía Mongol."
   },
   {
     "id": 51,
     "grado": 3,
     "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentra Samarcanda, centro del imperio de Tamerlán?",
+    "pregunta": "¿En qué país se encuentra la monárquia de los Zares?",
     "opciones": [
-      "Kazajistán",
-      "Kirguistán",
-      "Uzbekistán",
-      "Turkmenistán"
+      "Rusia",
+      "Austria",
+      "Alemania",
+      "Belgica"
     ],
-    "correcta": "Uzbekistán",
-    "explicacion": "Fue un centro de la Ruta de la Seda."
-  },
-  {
-    "id": 52,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentran las ruinas de Aksum?",
-    "opciones": [
-      "Eritrea",
-      "Etiopía",
-      "Sudán",
-      "Túnez"
-    ],
-    "correcta": "Etiopía",
-    "explicacion": "Aksum fue centro de un antiguo reino comercial."
-  },
-  {
-    "id": 53,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentra la antigua ciudad de Anuradhapura?",
-    "opciones": [
-      "Nepal",
-      "Bután",
-      "Sri Lanka",
-      "Bangladés"
-    ],
-    "correcta": "Sri Lanka",
-    "explicacion": "Fue un importante centro budista y real."
-  },
-  {
-    "id": 54,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentran las ruinas del Gran Zimbabue?",
-    "opciones": [
-      "Tanzania",
-      "Zimbabue",
-      "Seychelles",
-      "Botsuana"
-    ],
-    "correcta": "Zimbabue",
-    "explicacion": "El conjunto medieval dio nombre al país."
-  },
-  {
-    "id": 55,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentra el histórico fuerte de Bahla?",
-    "opciones": [
-      "Turquía",
-      "Azerbaiyán",
-      "Omán",
-      "Irán"
-    ],
-    "correcta": "Omán",
-    "explicacion": "Es un ejemplo de arquitectura defensiva de adobe."
-  },
-  {
-    "id": 56,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentran las ruinas de Persépolis?",
-    "opciones": [
-      "Irán",
-      "Líbano",
-      "Jordania",
-      "Baréin"
-    ],
-    "correcta": "Irán",
-    "explicacion": "Fue un centro ceremonial aqueménida."
-  },
-  {
-    "id": 57,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentran las pirámides de Meroe?",
-    "opciones": [
-      "Eritrea",
-      "Túnez",
-      "Sudán",
-      "Yibuti"
-    ],
-    "correcta": "Sudán",
-    "explicacion": "Pertenecen al antiguo reino de Kush."
-  },
-  {
-    "id": 58,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentran las ruinas de Karakórum?",
-    "opciones": [
-      "Corea del Sur",
-      "China",
-      "Japón",
-      "Mongolia"
-    ],
-    "correcta": "Mongolia",
-    "explicacion": "Fue capital del Imperio mongol en el siglo XIII."
-  },
-  {
-    "id": 59,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentra la histórica ciudad de Tombuctú?",
-    "opciones": [
-      "Ghana",
-      "Camerún",
-      "Malí",
-      "República Democrática del Congo"
-    ],
-    "correcta": "Malí",
-    "explicacion": "Fue un centro de comercio y estudios islámicos."
-  },
-  {
-    "id": 60,
-    "grado": 3,
-    "categoria": "Historia mundial",
-    "pregunta": "¿En qué país se encuentran las ruinas de Mohenjo-Daro?",
-    "opciones": [
-      "Nepal",
-      "India",
-      "Sri Lanka",
-      "Pakistán"
-    ],
-    "correcta": "Pakistán",
-    "explicacion": "Fue una ciudad de la civilización del Indo."
+    "correcta": "Rusia",
+    "explicacion": "Fue un Rusia donde existieron los Zares."
   },
   {
     "id": 61,
@@ -941,29 +815,29 @@
     "id": 68,
     "grado": 1,
     "categoria": "Gastronomía",
-    "pregunta": "¿En qué país son tradicionales los gofres de Lieja?",
+    "pregunta": "¿En qué país son tradicionales comer Cuyos?",
     "opciones": [
-      "Bélgica",
-      "Liechtenstein",
-      "Alemania",
-      "Reino Unido"
+      "Bolivia",
+      "Colombia",
+      "Perú",
+      "Ecuador"
     ],
-    "correcta": "Bélgica",
-    "explicacion": "Se distinguen por su azúcar perlado."
+    "correcta": "Perú",
+    "explicacion": "Se distinguen por comer cuyos."
   },
   {
     "id": 69,
     "grado": 1,
     "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional la poutine de Quebec?",
+    "pregunta": "¿En qué país es tradicional sus Quesos de Montaña?",
     "opciones": [
-      "Costa Rica",
-      "Cuba",
-      "Canadá",
-      "Panamá"
+      "Francia",
+      "Italia",
+      "Paises Bajos",
+      "Suiza"
     ],
-    "correcta": "Canadá",
-    "explicacion": "Combina papas fritas, queso y salsa."
+    "correcta": "Suiza",
+    "explicacion": "Conocido por sus Quesos Gruyére , Emmental y Appenzeller."
   },
   {
     "id": 70,
@@ -983,43 +857,43 @@
     "id": 71,
     "grado": 2,
     "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el gulash?",
+    "pregunta": "¿De qué país es la Carne de res más Cara?",
     "opciones": [
-      "Hungría",
-      "Eslovenia",
-      "República Checa",
+      "Argentina",
+      "Arabia Saudita",
+      "Japón",
       "Rumania"
     ],
-    "correcta": "Hungría",
-    "explicacion": "Es un guiso asociado con el pimentón."
+    "correcta": "Japón",
+    "explicacion": "Es la carne Kobe con un precio de 500 UDS/KG."
   },
   {
     "id": 72,
     "grado": 2,
     "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el bibimbap de Jeonju?",
+    "pregunta": "¿En qué país es reconocido por su Salmon?",
     "opciones": [
       "China",
-      "Corea del Sur",
+      "Filipinas",
       "Japón",
-      "Taiwán"
+      "Canadá"
     ],
-    "correcta": "Corea del Sur",
-    "explicacion": "Combina arroz, verduras y otros ingredientes."
+    "correcta": "Canadá",
+    "explicacion": "Esta considerado como el país con mejor Salmon, asi como Irlanda , Australia y Reino Unido."
   },
   {
     "id": 73,
     "grado": 2,
     "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el ají de gallina?",
+    "pregunta": "¿En qué país la comida es más Picante?",
     "opciones": [
-      "Brasil",
-      "Perú",
-      "Ecuador",
-      "Uruguay"
+      "Tailandia",
+      "China",
+      "India",
+      "Mexico"
     ],
-    "correcta": "Perú",
-    "explicacion": "Es un plato cremoso con ají amarillo."
+    "correcta": "India",
+    "explicacion": "Tienen comida picante intenso y especiado."
   },
   {
     "id": 74,
@@ -1053,15 +927,15 @@
     "id": 76,
     "grado": 2,
     "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional la pastela de Fez?",
+    "pregunta": "¿En qué país es proviene la Manzana?",
     "opciones": [
       "Egipto",
-      "Eritrea",
-      "Marruecos",
-      "Sudán"
+      "Kazajistán",
+      "Israel",
+      "Argentina"
     ],
-    "correcta": "Marruecos",
-    "explicacion": "Es un pastel salado y dulce de masa fina."
+    "correcta": "Kazajistán",
+    "explicacion": "Es de donde proviene la Manzana."
   },
   {
     "id": 77,
@@ -1095,169 +969,15 @@
     "id": 79,
     "grado": 2,
     "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional la tarta Sacher?",
+    "pregunta": "¿En qué país es existen más corderos que habitantes?",
     "opciones": [
       "Austria",
-      "Mónaco",
-      "Portugal",
-      "Malta"
-    ],
-    "correcta": "Austria",
-    "explicacion": "Es una tarta de chocolate con albaricoque."
-  },
-  {
-    "id": 80,
-    "grado": 2,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional la bandeja paisa?",
-    "opciones": [
-      "Uruguay",
-      "Guyana",
-      "Venezuela",
-      "Colombia"
-    ],
-    "correcta": "Colombia",
-    "explicacion": "Incluye frijoles, arroz y otros acompañamientos."
-  },
-  {
-    "id": 81,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el khachapuri adjariano?",
-    "opciones": [
-      "Jordania",
-      "Georgia",
-      "Turquía",
-      "Irán"
-    ],
-    "correcta": "Georgia",
-    "explicacion": "Es un pan con queso y huevo."
-  },
-  {
-    "id": 82,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el ceebu jën?",
-    "opciones": [
-      "Senegal",
-      "Chad",
-      "Camerún",
-      "Malí"
-    ],
-    "correcta": "Senegal",
-    "explicacion": "Es un plato de arroz y pescado."
-  },
-  {
-    "id": 83,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional la sopa lohikeitto?",
-    "opciones": [
-      "Estonia",
-      "Finlandia",
-      "Suecia",
+      "Nueva Zelanda",
+      "Mongolia",
       "Islandia"
     ],
-    "correcta": "Finlandia",
-    "explicacion": "Es una sopa cremosa de salmón."
-  },
-  {
-    "id": 84,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el hákarl?",
-    "opciones": [
-      "Lituania",
-      "Islandia",
-      "Dinamarca",
-      "Finlandia"
-    ],
-    "correcta": "Islandia",
-    "explicacion": "Se prepara con tiburón fermentado."
-  },
-  {
-    "id": 85,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el rendang de Minangkabau?",
-    "opciones": [
-      "Indonesia",
-      "Filipinas",
-      "Laos",
-      "Singapur"
-    ],
-    "correcta": "Indonesia",
-    "explicacion": "Es carne cocinada lentamente con especias."
-  },
-  {
-    "id": 86,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el sisig de Pampanga?",
-    "opciones": [
-      "Filipinas",
-      "Laos",
-      "Camboya",
-      "Myanmar"
-    ],
-    "correcta": "Filipinas",
-    "explicacion": "Suele prepararse con cerdo y cítricos."
-  },
-  {
-    "id": 87,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el żurek?",
-    "opciones": [
-      "Eslovaquia",
-      "Ucrania",
-      "Serbia",
-      "Polonia"
-    ],
-    "correcta": "Polonia",
-    "explicacion": "Es una sopa de centeno fermentado."
-  },
-  {
-    "id": 88,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el bryndzové halušky?",
-    "opciones": [
-      "Polonia",
-      "República Checa",
-      "Eslovaquia",
-      "Hungría"
-    ],
-    "correcta": "Eslovaquia",
-    "explicacion": "Son pequeñas piezas de masa con queso de oveja."
-  },
-  {
-    "id": 89,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el ema datshi?",
-    "opciones": [
-      "Nepal",
-      "Sri Lanka",
-      "Bután",
-      "Bangladés"
-    ],
-    "correcta": "Bután",
-    "explicacion": "Combina chiles y queso."
-  },
-  {
-    "id": 90,
-    "grado": 3,
-    "categoria": "Gastronomía",
-    "pregunta": "¿En qué país es tradicional el bobotie del Cabo?",
-    "opciones": [
-      "Madagascar",
-      "Kenia",
-      "Sudáfrica",
-      "Zimbabue"
-    ],
-    "correcta": "Sudáfrica",
-    "explicacion": "Es carne especiada horneada con cobertura de huevo."
+    "correcta": "Mongolia",
+    "explicacion": "Existen 7.6 corderos por cada persona."
   },
   {
     "id": 91,
@@ -1319,7 +1039,7 @@
     "id": 95,
     "grado": 1,
     "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el desfile de Acción de Gracias de Macy’s?",
+    "pregunta": "¿En qué país se celebra el desfile de Acción de Gracias?",
     "opciones": [
       "Guatemala",
       "Costa Rica",
@@ -1426,20 +1146,6 @@
     ],
     "correcta": "Perú",
     "explicacion": "Es una recreación de la fiesta inca del Sol."
-  },
-  {
-    "id": 103,
-    "grado": 2,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el festival Up Helly Aa de Lerwick?",
-    "opciones": [
-      "Reino Unido",
-      "Italia",
-      "Malta",
-      "Liechtenstein"
-    ],
-    "correcta": "Reino Unido",
-    "explicacion": "Incluye una procesión con antorchas."
   },
   {
     "id": 104,
@@ -1566,118 +1272,6 @@
     ],
     "correcta": "Bután",
     "explicacion": "Incluye danzas rituales con máscaras."
-  },
-  {
-    "id": 113,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el festival de vodún de Ouidah?",
-    "opciones": [
-      "Guinea",
-      "Gabón",
-      "Senegal",
-      "Benín"
-    ],
-    "correcta": "Benín",
-    "explicacion": "Reúne prácticas religiosas y culturales locales."
-  },
-  {
-    "id": 114,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el Timkat de Gondar?",
-    "opciones": [
-      "Túnez",
-      "Egipto",
-      "Etiopía",
-      "Marruecos"
-    ],
-    "correcta": "Etiopía",
-    "explicacion": "Conmemora el bautismo de Jesús."
-  },
-  {
-    "id": 115,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el festival cultural de Goroka?",
-    "opciones": [
-      "Nueva Zelanda",
-      "Australia",
-      "Kiribati",
-      "Papúa Nueva Guinea"
-    ],
-    "correcta": "Papúa Nueva Guinea",
-    "explicacion": "Reúne grupos con vestimentas y danzas tradicionales."
-  },
-  {
-    "id": 116,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el Nyepi de Bali?",
-    "opciones": [
-      "Myanmar",
-      "Indonesia",
-      "Laos",
-      "Malasia"
-    ],
-    "correcta": "Indonesia",
-    "explicacion": "Es un día de silencio del calendario balinés."
-  },
-  {
-    "id": 117,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra la fiesta Jāņi?",
-    "opciones": [
-      "Estonia",
-      "Islandia",
-      "Dinamarca",
-      "Letonia"
-    ],
-    "correcta": "Letonia",
-    "explicacion": "Conmemora el solsticio de verano."
-  },
-  {
-    "id": 118,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el festival Surva de Pernik?",
-    "opciones": [
-      "Grecia",
-      "Bulgaria",
-      "Eslovenia",
-      "Polonia"
-    ],
-    "correcta": "Bulgaria",
-    "explicacion": "Destaca por sus máscaras y disfraces rituales."
-  },
-  {
-    "id": 119,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el Indra Jatra de Katmandú?",
-    "opciones": [
-      "Nepal",
-      "Bangladés",
-      "Sri Lanka",
-      "India"
-    ],
-    "correcta": "Nepal",
-    "explicacion": "Incluye procesiones y danzas rituales."
-  },
-  {
-    "id": 120,
-    "grado": 3,
-    "categoria": "Tradiciones y festividades",
-    "pregunta": "¿En qué país se celebra el festival Homowo de los ga de Acra?",
-    "opciones": [
-      "Gabón",
-      "Nigeria",
-      "Ghana",
-      "Senegal"
-    ],
-    "correcta": "Ghana",
-    "explicacion": "Conmemora la superación de una hambruna."
   },
   {
     "id": 121,
@@ -1848,20 +1442,6 @@
     "explicacion": "Está en Oslo."
   },
   {
-    "id": 133,
-    "grado": 2,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra el Museo Magritte?",
-    "opciones": [
-      "Bélgica",
-      "España",
-      "Suiza",
-      "Liechtenstein"
-    ],
-    "correcta": "Bélgica",
-    "explicacion": "Está en Bruselas."
-  },
-  {
     "id": 134,
     "grado": 2,
     "categoria": "Arte y literatura",
@@ -1890,20 +1470,6 @@
     "explicacion": "Está en Bogotá."
   },
   {
-    "id": 136,
-    "grado": 2,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se conserva el Libro de Kells en Trinity College?",
-    "opciones": [
-      "Malta",
-      "Suiza",
-      "Irlanda",
-      "Austria"
-    ],
-    "correcta": "Irlanda",
-    "explicacion": "Es un manuscrito iluminado medieval."
-  },
-  {
     "id": 137,
     "grado": 2,
     "categoria": "Arte y literatura",
@@ -1918,20 +1484,6 @@
     "explicacion": "Está en Valparaíso."
   },
   {
-    "id": 138,
-    "grado": 2,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra la librería Lello?",
-    "opciones": [
-      "Portugal",
-      "Alemania",
-      "Austria",
-      "Francia"
-    ],
-    "correcta": "Portugal",
-    "explicacion": "Está en Oporto."
-  },
-  {
     "id": 139,
     "grado": 2,
     "categoria": "Arte y literatura",
@@ -1944,20 +1496,6 @@
     ],
     "correcta": "Suecia",
     "explicacion": "Está en Estocolmo."
-  },
-  {
-    "id": 140,
-    "grado": 2,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra el Museo Ghibli?",
-    "opciones": [
-      "Mongolia",
-      "Japón",
-      "Corea del Sur",
-      "Taiwán"
-    ],
-    "correcta": "Japón",
-    "explicacion": "Está en Mitaka, Tokio."
   },
   {
     "id": 141,
@@ -2000,104 +1538,6 @@
     ],
     "correcta": "Serbia",
     "explicacion": "Conserva documentos y objetos del inventor."
-  },
-  {
-    "id": 144,
-    "grado": 3,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra el Museo Mucha de Praga?",
-    "opciones": [
-      "Rumania",
-      "Bulgaria",
-      "Eslovenia",
-      "República Checa"
-    ],
-    "correcta": "República Checa",
-    "explicacion": "Está dedicado al artista Alfons Mucha."
-  },
-  {
-    "id": 145,
-    "grado": 3,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra el museo nacional de arte M. K. Čiurlionis de Kaunas?",
-    "opciones": [
-      "Lituania",
-      "Suecia",
-      "Letonia",
-      "Estonia"
-    ],
-    "correcta": "Lituania",
-    "explicacion": "Conserva obras del pintor y compositor."
-  },
-  {
-    "id": 146,
-    "grado": 3,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra el museo de arte Kumu?",
-    "opciones": [
-      "Noruega",
-      "Finlandia",
-      "Islandia",
-      "Estonia"
-    ],
-    "correcta": "Estonia",
-    "explicacion": "Está en Tallin."
-  },
-  {
-    "id": 147,
-    "grado": 3,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se exhibe La dama del armiño de Leonardo?",
-    "opciones": [
-      "Serbia",
-      "Bulgaria",
-      "Eslovaquia",
-      "Polonia"
-    ],
-    "correcta": "Polonia",
-    "explicacion": "Está en el Museo Czartoryski de Cracovia."
-  },
-  {
-    "id": 148,
-    "grado": 3,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra el mausoleo del poeta Hafez?",
-    "opciones": [
-      "Emiratos Árabes Unidos",
-      "Omán",
-      "Irán",
-      "Qatar"
-    ],
-    "correcta": "Irán",
-    "explicacion": "Está en Shiraz."
-  },
-  {
-    "id": 149,
-    "grado": 3,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se practica el batik indonesio reconocido por UNESCO en 2009?",
-    "opciones": [
-      "Vietnam",
-      "Myanmar",
-      "Laos",
-      "Indonesia"
-    ],
-    "correcta": "Indonesia",
-    "explicacion": "Utiliza cera para reservar zonas del tejido al teñirlo."
-  },
-  {
-    "id": 150,
-    "grado": 3,
-    "categoria": "Arte y literatura",
-    "pregunta": "¿En qué país se encuentra el Museo Savitsky de Nukus?",
-    "opciones": [
-      "Turkmenistán",
-      "Tayikistán",
-      "Uzbekistán",
-      "Kazajistán"
-    ],
-    "correcta": "Uzbekistán",
-    "explicacion": "Conserva una importante colección de vanguardia artística."
   },
   {
     "id": 151,
@@ -2310,20 +1750,6 @@
     "explicacion": "Está en Estambul."
   },
   {
-    "id": 166,
-    "grado": 2,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el complejo Marina Bay Sands?",
-    "opciones": [
-      "Myanmar",
-      "Indonesia",
-      "Timor Oriental",
-      "Singapur"
-    ],
-    "correcta": "Singapur",
-    "explicacion": "Destaca por su plataforma elevada."
-  },
-  {
     "id": 167,
     "grado": 2,
     "categoria": "Monumentos y arquitectura",
@@ -2366,20 +1792,6 @@
     "explicacion": "Está en Taipéi."
   },
   {
-    "id": 170,
-    "grado": 2,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el Atomium?",
-    "opciones": [
-      "Bélgica",
-      "Alemania",
-      "Austria",
-      "Malta"
-    ],
-    "correcta": "Bélgica",
-    "explicacion": "Fue construido para la exposición de Bruselas de 1958."
-  },
-  {
     "id": 171,
     "grado": 3,
     "categoria": "Monumentos y arquitectura",
@@ -2392,132 +1804,6 @@
     ],
     "correcta": "Bután",
     "explicacion": "Está situado sobre un acantilado en el valle de Paro."
-  },
-  {
-    "id": 172,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra la pagoda Shwedagon?",
-    "opciones": [
-      "Camboya",
-      "Singapur",
-      "Laos",
-      "Myanmar"
-    ],
-    "correcta": "Myanmar",
-    "explicacion": "Está en Rangún."
-  },
-  {
-    "id": 173,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el monumento Pha That Luang?",
-    "opciones": [
-      "Laos",
-      "Camboya",
-      "Indonesia",
-      "Timor Oriental"
-    ],
-    "correcta": "Laos",
-    "explicacion": "Es una estupa dorada de Vientián."
-  },
-  {
-    "id": 174,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra la mezquita de los Sesenta Domos?",
-    "opciones": [
-      "Sri Lanka",
-      "Bután",
-      "India",
-      "Bangladés"
-    ],
-    "correcta": "Bangladés",
-    "explicacion": "Está en Bagerhat."
-  },
-  {
-    "id": 175,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el monasterio de Geghard?",
-    "opciones": [
-      "Armenia",
-      "Jordania",
-      "Irak",
-      "Azerbaiyán"
-    ],
-    "correcta": "Armenia",
-    "explicacion": "Parte del complejo está excavada en roca."
-  },
-  {
-    "id": 176,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el monasterio de Jvari?",
-    "opciones": [
-      "Azerbaiyán",
-      "Jordania",
-      "Omán",
-      "Georgia"
-    ],
-    "correcta": "Georgia",
-    "explicacion": "Está cerca de Mtsjeta."
-  },
-  {
-    "id": 177,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el puente Stari Most?",
-    "opciones": [
-      "Ucrania",
-      "Bosnia y Herzegovina",
-      "Rusia",
-      "Bulgaria"
-    ],
-    "correcta": "Bosnia y Herzegovina",
-    "explicacion": "Cruza el río Neretva en Mostar."
-  },
-  {
-    "id": 178,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentran las Torres de la Llama?",
-    "opciones": [
-      "Azerbaiyán",
-      "Turquía",
-      "Armenia",
-      "Qatar"
-    ],
-    "correcta": "Azerbaiyán",
-    "explicacion": "Dominan el paisaje urbano de Bakú."
-  },
-  {
-    "id": 179,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el monumento de la Neutralidad de Asjabad?",
-    "opciones": [
-      "Uzbekistán",
-      "Kazajistán",
-      "Turkmenistán",
-      "Tayikistán"
-    ],
-    "correcta": "Turkmenistán",
-    "explicacion": "Es una estructura monumental de la ciudad."
-  },
-  {
-    "id": 180,
-    "grado": 3,
-    "categoria": "Monumentos y arquitectura",
-    "pregunta": "¿En qué país se encuentra el edificio modernista Fiat Tagliero?",
-    "opciones": [
-      "Eritrea",
-      "Marruecos",
-      "Sudán",
-      "Yibuti"
-    ],
-    "correcta": "Eritrea",
-    "explicacion": "Está en Asmara."
   },
   {
     "id": 181,
@@ -2730,20 +2016,6 @@
     "explicacion": "Su circuito recorre calles del principado."
   },
   {
-    "id": 196,
-    "grado": 2,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el circuito de Spa-Francorchamps?",
-    "opciones": [
-      "Bélgica",
-      "Irlanda",
-      "Países Bajos",
-      "Alemania"
-    ],
-    "correcta": "Bélgica",
-    "explicacion": "Es conocido por su trazado en las Ardenas."
-  },
-  {
     "id": 197,
     "grado": 2,
     "categoria": "Deportes",
@@ -2756,20 +2028,6 @@
     ],
     "correcta": "Italia",
     "explicacion": "Está cerca de Milán."
-  },
-  {
-    "id": 198,
-    "grado": 2,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el estadio Eden Park?",
-    "opciones": [
-      "Nueva Zelanda",
-      "Papúa Nueva Guinea",
-      "Kiribati",
-      "Nauru"
-    ],
-    "correcta": "Nueva Zelanda",
-    "explicacion": "Está en Auckland."
   },
   {
     "id": 199,
@@ -2798,146 +2056,6 @@
     ],
     "correcta": "Qatar",
     "explicacion": "La final se disputó en Lusail."
-  },
-  {
-    "id": 201,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra la pista de patinaje de Medeu?",
-    "opciones": [
-      "Kirguistán",
-      "Turkmenistán",
-      "Uzbekistán",
-      "Kazajistán"
-    ],
-    "correcta": "Kazajistán",
-    "explicacion": "Está cerca de Almatý."
-  },
-  {
-    "id": 202,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el centro de saltos de esquí de Planica?",
-    "opciones": [
-      "Bulgaria",
-      "Eslovenia",
-      "Rumania",
-      "Rusia"
-    ],
-    "correcta": "Eslovenia",
-    "explicacion": "Es famoso por el vuelo de esquí."
-  },
-  {
-    "id": 203,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el centro de deportes de invierno de Otepää?",
-    "opciones": [
-      "Estonia",
-      "Islandia",
-      "Noruega",
-      "Suecia"
-    ],
-    "correcta": "Estonia",
-    "explicacion": "Es conocido por el esquí de fondo."
-  },
-  {
-    "id": 204,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se celebra la carrera de orientación Jukola?",
-    "opciones": [
-      "Finlandia",
-      "Islandia",
-      "Suecia",
-      "Lituania"
-    ],
-    "correcta": "Finlandia",
-    "explicacion": "Es una competición de relevos."
-  },
-  {
-    "id": 205,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se practica la lucha tradicional bökh en Naadam?",
-    "opciones": [
-      "Mongolia",
-      "Taiwán",
-      "Japón",
-      "China"
-    ],
-    "correcta": "Mongolia",
-    "explicacion": "Es una de las tres disciplinas del festival."
-  },
-  {
-    "id": 206,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el estadio Croke Park?",
-    "opciones": [
-      "Alemania",
-      "Irlanda",
-      "San Marino",
-      "Malta"
-    ],
-    "correcta": "Irlanda",
-    "explicacion": "Es sede de importantes partidos de deportes gaélicos."
-  },
-  {
-    "id": 207,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se disputa la carrera de esquí Lauberhorn?",
-    "opciones": [
-      "Malta",
-      "Bélgica",
-      "Alemania",
-      "Suiza"
-    ],
-    "correcta": "Suiza",
-    "explicacion": "Se celebra en Wengen."
-  },
-  {
-    "id": 208,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el circuito Hungaroring?",
-    "opciones": [
-      "República Checa",
-      "Eslovaquia",
-      "Eslovenia",
-      "Hungría"
-    ],
-    "correcta": "Hungría",
-    "explicacion": "Está cerca de Budapest."
-  },
-  {
-    "id": 209,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el circuito internacional de Sakhir?",
-    "opciones": [
-      "Emiratos Árabes Unidos",
-      "Georgia",
-      "Baréin",
-      "Turquía"
-    ],
-    "correcta": "Baréin",
-    "explicacion": "Acoge un Gran Premio de Fórmula 1."
-  },
-  {
-    "id": 210,
-    "grado": 3,
-    "categoria": "Deportes",
-    "pregunta": "¿En qué país se encuentra el pabellón Žalgirio Arena?",
-    "opciones": [
-      "Estonia",
-      "Suecia",
-      "Finlandia",
-      "Lituania"
-    ],
-    "correcta": "Lituania",
-    "explicacion": "Está en Kaunas y acoge partidos de baloncesto."
   },
   {
     "id": 211,
@@ -3010,20 +2128,6 @@
     "explicacion": "Son aves no voladoras."
   },
   {
-    "id": 216,
-    "grado": 1,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional Banff?",
-    "opciones": [
-      "Canadá",
-      "México",
-      "Haití",
-      "Belice"
-    ],
-    "correcta": "Canadá",
-    "explicacion": "Está en las Montañas Rocosas."
-  },
-  {
     "id": 217,
     "grado": 1,
     "categoria": "Naturaleza y animales",
@@ -3050,20 +2154,6 @@
     ],
     "correcta": "Kenia",
     "explicacion": "Es famosa por la migración de ñus."
-  },
-  {
-    "id": 219,
-    "grado": 1,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional de Lençóis Maranhenses?",
-    "opciones": [
-      "Colombia",
-      "Guyana",
-      "Brasil",
-      "Chile"
-    ],
-    "correcta": "Brasil",
-    "explicacion": "Destaca por sus dunas y lagunas estacionales."
   },
   {
     "id": 220,
@@ -3136,90 +2226,6 @@
     "explicacion": "Protege una gran diversidad de fauna africana."
   },
   {
-    "id": 225,
-    "grado": 2,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional Torres del Paine?",
-    "opciones": [
-      "Argentina",
-      "Colombia",
-      "Guyana",
-      "Chile"
-    ],
-    "correcta": "Chile",
-    "explicacion": "Está en la Patagonia chilena."
-  },
-  {
-    "id": 226,
-    "grado": 2,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional Vatnajökull?",
-    "opciones": [
-      "Suecia",
-      "Islandia",
-      "Dinamarca",
-      "Noruega"
-    ],
-    "correcta": "Islandia",
-    "explicacion": "Incluye un enorme glaciar y volcanes."
-  },
-  {
-    "id": 227,
-    "grado": 2,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque de monos de Jigokudani?",
-    "opciones": [
-      "China",
-      "Corea del Sur",
-      "Japón",
-      "Mongolia"
-    ],
-    "correcta": "Japón",
-    "explicacion": "Es famoso por los macacos que se bañan en aguas termales."
-  },
-  {
-    "id": 228,
-    "grado": 2,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional Etosha?",
-    "opciones": [
-      "Namibia",
-      "Madagascar",
-      "Zimbabue",
-      "Botsuana"
-    ],
-    "correcta": "Namibia",
-    "explicacion": "Destaca por su gran salar y fauna."
-  },
-  {
-    "id": 229,
-    "grado": 2,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el delta interior del Okavango?",
-    "opciones": [
-      "Botsuana",
-      "Kenia",
-      "Madagascar",
-      "Ruanda"
-    ],
-    "correcta": "Botsuana",
-    "explicacion": "Sus aguas forman extensos humedales."
-  },
-  {
-    "id": 230,
-    "grado": 2,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional de los Volcanes de las montañas Virunga?",
-    "opciones": [
-      "Tanzania",
-      "Kenia",
-      "Namibia",
-      "Ruanda"
-    ],
-    "correcta": "Ruanda",
-    "explicacion": "Protege gorilas de montaña."
-  },
-  {
     "id": 231,
     "grado": 3,
     "categoria": "Naturaleza y animales",
@@ -3262,48 +2268,6 @@
     "explicacion": "Protege ecosistemas marinos del mar de Sulú."
   },
   {
-    "id": 234,
-    "grado": 3,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra la reserva de tortugas de Ras al Jinz?",
-    "opciones": [
-      "Líbano",
-      "Turquía",
-      "Omán",
-      "Irak"
-    ],
-    "correcta": "Omán",
-    "explicacion": "Es un lugar de anidación de tortugas verdes."
-  },
-  {
-    "id": 235,
-    "grado": 3,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional Gargantas del Río Negro?",
-    "opciones": [
-      "Ruanda",
-      "Zimbabue",
-      "Botsuana",
-      "Mauricio"
-    ],
-    "correcta": "Mauricio",
-    "explicacion": "Protege bosques y especies endémicas."
-  },
-  {
-    "id": 236,
-    "grado": 3,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional de Loango?",
-    "opciones": [
-      "Gabón",
-      "Malí",
-      "República Democrática del Congo",
-      "Benín"
-    ],
-    "correcta": "Gabón",
-    "explicacion": "Combina playas, bosques y sabanas."
-  },
-  {
     "id": 237,
     "grado": 3,
     "categoria": "Naturaleza y animales",
@@ -3316,62 +2280,6 @@
     ],
     "correcta": "Uganda",
     "explicacion": "Es hábitat de gorilas de montaña."
-  },
-  {
-    "id": 238,
-    "grado": 3,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra la reserva forestal de Sinharaja?",
-    "opciones": [
-      "Bután",
-      "Bangladés",
-      "Pakistán",
-      "Sri Lanka"
-    ],
-    "correcta": "Sri Lanka",
-    "explicacion": "Protege selva tropical de gran biodiversidad."
-  },
-  {
-    "id": 239,
-    "grado": 3,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país se encuentra el parque nacional Gunung Mulu?",
-    "opciones": [
-      "Camboya",
-      "Vietnam",
-      "Tailandia",
-      "Malasia"
-    ],
-    "correcta": "Malasia",
-    "explicacion": "Es famoso por sus grandes cuevas."
-  },
-  {
-    "id": 240,
-    "grado": 3,
-    "categoria": "Naturaleza y animales",
-    "pregunta": "¿En qué país habitan los okapis de forma natural?",
-    "opciones": [
-      "Camerún",
-      "República Democrática del Congo",
-      "Gabón",
-      "Guinea"
-    ],
-    "correcta": "República Democrática del Congo",
-    "explicacion": "Son parientes de las jirafas que viven en bosques."
-  },
-  {
-    "id": 241,
-    "grado": 1,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra la sede del CERN en Meyrin?",
-    "opciones": [
-      "Suiza",
-      "Austria",
-      "Italia",
-      "Mónaco"
-    ],
-    "correcta": "Suiza",
-    "explicacion": "El laboratorio se extiende también a territorio francés."
   },
   {
     "id": 242,
@@ -3514,20 +2422,6 @@
     "explicacion": "Está junto al círculo polar ártico."
   },
   {
-    "id": 252,
-    "grado": 2,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra la Bóveda Global de Semillas de Svalbard?",
-    "opciones": [
-      "Lituania",
-      "Noruega",
-      "Estonia",
-      "Finlandia"
-    ],
-    "correcta": "Noruega",
-    "explicacion": "Conserva copias de semillas agrícolas."
-  },
-  {
     "id": 253,
     "grado": 2,
     "categoria": "Curiosidades de los países",
@@ -3540,20 +2434,6 @@
     ],
     "correcta": "Suecia",
     "explicacion": "Se reconstruyen sus espacios de hielo cada invierno."
-  },
-  {
-    "id": 254,
-    "grado": 2,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra la laguna geotérmica Blue Lagoon?",
-    "opciones": [
-      "Noruega",
-      "Finlandia",
-      "Estonia",
-      "Islandia"
-    ],
-    "correcta": "Islandia",
-    "explicacion": "Está en la península de Reykjanes."
   },
   {
     "id": 255,
@@ -3638,160 +2518,6 @@
     ],
     "correcta": "Portugal",
     "explicacion": "Es una región autónoma portuguesa."
-  },
-  {
-    "id": 261,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra la presa de Katse?",
-    "opciones": [
-      "Botsuana",
-      "Kenia",
-      "Lesoto",
-      "Madagascar"
-    ],
-    "correcta": "Lesoto",
-    "explicacion": "Forma parte de un proyecto hídrico de las tierras altas."
-  },
-  {
-    "id": 262,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra el hipogeo de Ħal Saflieni?",
-    "opciones": [
-      "Malta",
-      "Irlanda",
-      "Portugal",
-      "Francia"
-    ],
-    "correcta": "Malta",
-    "explicacion": "Es un complejo prehistórico subterráneo."
-  },
-  {
-    "id": 263,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra el monte Titano con sus tres torres?",
-    "opciones": [
-      "Suiza",
-      "Italia",
-      "San Marino",
-      "Bélgica"
-    ],
-    "correcta": "San Marino",
-    "explicacion": "Las torres son símbolos de la república."
-  },
-  {
-    "id": 264,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra el santuario de Meritxell?",
-    "opciones": [
-      "Alemania",
-      "Andorra",
-      "Portugal",
-      "Reino Unido"
-    ],
-    "correcta": "Andorra",
-    "explicacion": "Está dedicado a la patrona del principado."
-  },
-  {
-    "id": 265,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra el castillo de Vaduz?",
-    "opciones": [
-      "Liechtenstein",
-      "Reino Unido",
-      "San Marino",
-      "Austria"
-    ],
-    "correcta": "Liechtenstein",
-    "explicacion": "Es residencia de la familia principesca."
-  },
-  {
-    "id": 266,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra la meseta minera conocida como Topside?",
-    "opciones": [
-      "Nauru",
-      "Vanuatu",
-      "Australia",
-      "Nueva Zelanda"
-    ],
-    "correcta": "Nauru",
-    "explicacion": "Fue explotada por sus depósitos de fosfato."
-  },
-  {
-    "id": 267,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra el atolón de Funafuti?",
-    "opciones": [
-      "Palaos",
-      "Kiribati",
-      "Australia",
-      "Tuvalu"
-    ],
-    "correcta": "Tuvalu",
-    "explicacion": "Es el principal centro administrativo del país."
-  },
-  {
-    "id": 268,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra la isla Kiritimati?",
-    "opciones": [
-      "Tuvalu",
-      "Palaos",
-      "Nauru",
-      "Kiribati"
-    ],
-    "correcta": "Kiribati",
-    "explicacion": "Es un gran atolón coralino del Pacífico."
-  },
-  {
-    "id": 269,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra la isla de Pentecostés, conocida por el salto naghol?",
-    "opciones": [
-      "Kiribati",
-      "Tuvalu",
-      "Vanuatu",
-      "Australia"
-    ],
-    "correcta": "Vanuatu",
-    "explicacion": "Es una tradición de salto desde torres de madera."
-  },
-  {
-    "id": 270,
-    "grado": 3,
-    "categoria": "Curiosidades de los países",
-    "pregunta": "¿En qué país se encuentra el lago de las medusas de Eil Malk?",
-    "opciones": [
-      "Nueva Zelanda",
-      "Kiribati",
-      "Palaos",
-      "Vanuatu"
-    ],
-    "correcta": "Palaos",
-    "explicacion": "Es un lago marino de las islas Rocosas."
-  },
-  {
-    "id": 271,
-    "grado": 1,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra la cumbre del Kilimanjaro?",
-    "opciones": [
-      "Tanzania",
-      "Kenia",
-      "Madagascar",
-      "Uganda"
-    ],
-    "correcta": "Tanzania",
-    "explicacion": "Es la montaña más alta de África."
   },
   {
     "id": 272,
@@ -3934,34 +2660,6 @@
     "explicacion": "Está en el norte del país."
   },
   {
-    "id": 282,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el salar de Uyuni?",
-    "opciones": [
-      "Ecuador",
-      "Argentina",
-      "Bolivia",
-      "Venezuela"
-    ],
-    "correcta": "Bolivia",
-    "explicacion": "Es una enorme llanura salina del altiplano."
-  },
-  {
-    "id": 283,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el lago Baikal?",
-    "opciones": [
-      "Rusia",
-      "Rumania",
-      "Serbia",
-      "Polonia"
-    ],
-    "correcta": "Rusia",
-    "explicacion": "Es el lago más profundo del mundo."
-  },
-  {
     "id": 284,
     "grado": 2,
     "categoria": "Geografía física",
@@ -3974,229 +2672,5 @@
     ],
     "correcta": "Venezuela",
     "explicacion": "Cae desde el Auyantepuy."
-  },
-  {
-    "id": 285,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el fiordo Milford Sound?",
-    "opciones": [
-      "Nueva Zelanda",
-      "Papúa Nueva Guinea",
-      "Nauru",
-      "Kiribati"
-    ],
-    "correcta": "Nueva Zelanda",
-    "explicacion": "Está en la Isla Sur."
-  },
-  {
-    "id": 286,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el fiordo Geiranger?",
-    "opciones": [
-      "Letonia",
-      "Noruega",
-      "Estonia",
-      "Islandia"
-    ],
-    "correcta": "Noruega",
-    "explicacion": "Es conocido por sus cascadas."
-  },
-  {
-    "id": 287,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el volcán Mayón?",
-    "opciones": [
-      "Myanmar",
-      "Indonesia",
-      "Tailandia",
-      "Filipinas"
-    ],
-    "correcta": "Filipinas",
-    "explicacion": "Está en la isla de Luzón."
-  },
-  {
-    "id": 288,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el lago Toba?",
-    "opciones": [
-      "Filipinas",
-      "Malasia",
-      "Camboya",
-      "Indonesia"
-    ],
-    "correcta": "Indonesia",
-    "explicacion": "Ocupa una gran caldera volcánica en Sumatra."
-  },
-  {
-    "id": 289,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el glaciar Aletsch?",
-    "opciones": [
-      "Suiza",
-      "Portugal",
-      "Alemania",
-      "Países Bajos"
-    ],
-    "correcta": "Suiza",
-    "explicacion": "Es el mayor glaciar de los Alpes por superficie."
-  },
-  {
-    "id": 290,
-    "grado": 2,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el cañón del Colca?",
-    "opciones": [
-      "Venezuela",
-      "Brasil",
-      "Argentina",
-      "Perú"
-    ],
-    "correcta": "Perú",
-    "explicacion": "Está en la región de Arequipa."
-  },
-  {
-    "id": 291,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el lago Bled?",
-    "opciones": [
-      "Eslovenia",
-      "República Checa",
-      "Serbia",
-      "Rumania"
-    ],
-    "correcta": "Eslovenia",
-    "explicacion": "Tiene una pequeña isla con una iglesia."
-  },
-  {
-    "id": 292,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el pico Ismail Samani?",
-    "opciones": [
-      "Tayikistán",
-      "Kirguistán",
-      "Uzbekistán",
-      "Turkmenistán"
-    ],
-    "correcta": "Tayikistán",
-    "explicacion": "Es una alta cumbre del Pamir."
-  },
-  {
-    "id": 293,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el lago Issyk-Kul?",
-    "opciones": [
-      "Kirguistán",
-      "Uzbekistán",
-      "Tayikistán",
-      "Turkmenistán"
-    ],
-    "correcta": "Kirguistán",
-    "explicacion": "Es un gran lago montañoso de Asia Central."
-  },
-  {
-    "id": 294,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el lago Assal?",
-    "opciones": [
-      "Egipto",
-      "Sudán",
-      "Marruecos",
-      "Yibuti"
-    ],
-    "correcta": "Yibuti",
-    "explicacion": "Es un lago salino situado bajo el nivel del mar."
-  },
-  {
-    "id": 295,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el macizo de Ennedi?",
-    "opciones": [
-      "Guinea",
-      "Benín",
-      "Chad",
-      "República Democrática del Congo"
-    ],
-    "correcta": "Chad",
-    "explicacion": "Destaca por sus arcos naturales de arenisca."
-  },
-  {
-    "id": 296,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el lago Nyos?",
-    "opciones": [
-      "Chad",
-      "Ghana",
-      "Camerún",
-      "República Democrática del Congo"
-    ],
-    "correcta": "Camerún",
-    "explicacion": "Ocupa un cráter volcánico."
-  },
-  {
-    "id": 297,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país nace el río Níger?",
-    "opciones": [
-      "Guinea",
-      "Senegal",
-      "Malí",
-      "Benín"
-    ],
-    "correcta": "Guinea",
-    "explicacion": "Su nacimiento está en las tierras altas guineanas."
-  },
-  {
-    "id": 298,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra la catarata Kaieteur?",
-    "opciones": [
-      "Surinam",
-      "Bolivia",
-      "Perú",
-      "Guyana"
-    ],
-    "correcta": "Guyana",
-    "explicacion": "Está en el río Potaro."
-  },
-  {
-    "id": 299,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra el embalse de Brokopondo?",
-    "opciones": [
-      "Surinam",
-      "Uruguay",
-      "Bolivia",
-      "Perú"
-    ],
-    "correcta": "Surinam",
-    "explicacion": "Fue creado mediante una presa en el río Surinam."
-  },
-  {
-    "id": 300,
-    "grado": 3,
-    "categoria": "Geografía física",
-    "pregunta": "¿En qué país se encuentra la cumbre del monte Ramelau?",
-    "opciones": [
-      "Timor Oriental",
-      "Indonesia",
-      "Camboya",
-      "Tailandia"
-    ],
-    "correcta": "Timor Oriental",
-    "explicacion": "Es el punto más alto del país."
   }
 ]
