@@ -12,6 +12,7 @@ const $ = id => document.getElementById(id);
 const SECUENCIA = [1, 1, 1, 2, 2, 3, 1, 1, 2, 2];
 const TIPOS = ["Fácil", "Fácil", "Fácil", "Intermedia", "Intermedia", "Difícil", "Bandera", "Imagen", "Cultura", "Ciudad"];
 let aciertosInicioEtapa = 0;
+let recordAnterior = 0, bonosRapidez = 0;
 
 const LIMITES = {
 
@@ -204,7 +205,7 @@ function responderMultiple(opcion, boton) {
     respondida = true;
     const acierto = opcion === multiple.correcta;
     const ganados = acierto ? ({ 1: 500, 2: 750, 3: 1000 })[gradoPregunta()] : 0;
-    if (acierto) { puntos += ganados + tiempo.bono; aciertos++; } else vidas--;
+    if (acierto) { puntos += ganados + tiempo.bono; bonosRapidez += tiempo.bono; aciertos++; } else vidas--;
     for (const b of $('opciones').children) {
         b.disabled = true;
         if (b.dataset.opcion === multiple.correcta) b.classList.add('correcta');
@@ -612,6 +613,7 @@ function mostrarPregunta() {
 }
 
 function finalizar(mensaje) {
+    if (terminado) return;
     detenerReloj();
 
     terminado = true;
@@ -634,6 +636,7 @@ function finalizar(mensaje) {
 
     actualizarMarcadores();
     registrarResultado();
+    mostrarResultadoFinal();
 
 }
 
@@ -666,7 +669,7 @@ function responder(evento) {
 
     puntos += ganados + (acierto ? tiempo.bono : 0);
 
-    if (acierto) aciertos++;
+    if (acierto) { aciertos++; bonosRapidez += tiempo.bono; }
 
     else vidas--;
 
@@ -773,6 +776,8 @@ function reiniciar() {
     detenerReloj(); ciudadesUsadas.clear(); $('reloj').hidden = true;
     if (!bienvenida.open) bienvenida.showModal();
 
+    recordAnterior = leerRecord();
+    bonosRapidez = 0;
     aciertosInicioEtapa = 0;
     etapa = 1;
 
@@ -913,7 +918,6 @@ $('restart').addEventListener('click', () => {
 
 });
 
-iniciar();
 
 // Ranking independiente de Imperio Hotelero.
 const nombreInput = $('jugador');
@@ -991,3 +995,58 @@ $('ver-ranking').addEventListener('click', () => {
 });
 $('ranking-mensual').addEventListener('click', () => mostrarRanking());
 $('ranking-historico').addEventListener('click', () => mostrarRanking(true));
+
+// v4.7: resumen final y comparación con el récord local al iniciar.
+const resultadoFinal = $('resultado-final');
+const formato = n => n.toLocaleString('es-MX');
+const enlaceJuego = 'https://juanmrdz2001.github.io/GeografiaMundial/';
+let textoCompartir = '';
+function mostrarResultadoFinal() {
+    const victoria = etapasCompletadas === 24;
+    const total = Math.min(preguntasTotales, etapasCompletadas === 24 ? 240 : (etapa - 1) * 10 + pregunta + 1);
+    const errores = Math.max(0, total - aciertos);
+    const efectividad = total ? 100 * aciertos / total : 0;
+    const nuevo = puntos > recordAnterior;
+    $('final-titulo').textContent = victoria ? '¡Desafío mundial completado!' : '¡Partida finalizada!';
+    $('final-icono').textContent = victoria || nuevo ? '🏆' : '🌎';
+    $('final-record').textContent = nuevo ? (recordAnterior === 0 ? '¡Tu primer récord personal!' : '¡Nuevo récord personal!') : puntos === recordAnterior ? '¡Igualaste tu récord!' : '¡Inténtalo de nuevo!';
+    $('final-diferencia').textContent = nuevo ? (recordAnterior ? `Superaste tu récord por ${formato(puntos - recordAnterior)} puntos` : '¡Ya tienes una marca que superar!') : puntos === recordAnterior ? 'Estás a un punto de superarlo.' : `Te faltaron ${formato(recordAnterior - puntos + 1)} puntos para superarlo.`;
+    $('final-puntos').textContent = formato(puntos);
+    $('final-etapa').textContent = `${etapa} de 24`;
+    $('final-completadas').textContent = etapasCompletadas;
+    $('final-aciertos').textContent = `${aciertos} de ${total}`;
+    $('final-errores').textContent = errores;
+    $('final-efectividad').textContent = `${efectividad.toFixed(1)} %`;
+    $('final-barra').value = efectividad;
+    $('final-bonos').textContent = `${formato(bonosRapidez)} pts`;
+    $('final-anterior').textContent = `${formato(recordAnterior)} pts`;
+    $('final-estado').textContent = '';
+    textoCompartir = `🌎 ¡Jugué Geografía Mundial!\n🏆 ${formato(puntos)} puntos${nuevo ? ' · ¡Nuevo récord personal!' : ''}\n🎯 ${aciertos}/${total} aciertos · Etapa ${etapa}/24\n¿Puedes superar mi puntuación?`;
+    $('final-confeti').replaceChildren();
+    if (nuevo || victoria) {
+        for (let i = 0; i < 36; i++) {
+            const pieza = document.createElement('i');
+            pieza.style.cssText = `--x:${Math.random()*100}%;--d:${Math.random()*.7}s;--g:${i*47%360}deg;--tono:${i*67%360}`;
+            $('final-confeti').append(pieza);
+        }
+    }
+    resultadoFinal.showModal();
+}
+$('final-repetir').addEventListener('click', () => { resultadoFinal.close(); reiniciar(); });
+$('final-ranking').addEventListener('click', () => { resultadoFinal.close(); mostrarRanking(); $('tabla-ranking').scrollIntoView({block:'start'}); });
+$('final-cerrar').addEventListener('click', () => resultadoFinal.close());
+$('final-compartir').addEventListener('click', async () => {
+    try {
+        if (navigator.share) {
+            await navigator.share({title:'Geografía Mundial', text:textoCompartir, url:enlaceJuego});
+        } else if (navigator.clipboard?.writeText) {
+            await navigator.clipboard.writeText(`${textoCompartir}\n${enlaceJuego}`);
+            $('final-estado').textContent = '¡Resultado copiado! Pégalo en WhatsApp o Facebook.';
+        } else {
+            window.prompt('Copia tu resultado para compartirlo:', `${textoCompartir}\n${enlaceJuego}`);
+        }
+    } catch (error) {
+        if (error.name !== 'AbortError') window.prompt('Copia tu resultado para compartirlo:', `${textoCompartir}\n${enlaceJuego}`);
+    }
+});
+iniciar();

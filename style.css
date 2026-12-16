@@ -483,3 +483,28 @@ footer { text-align: center; padding: 18px; font-size: .85rem; }
 .resumen-premio { color:#4ade80; }
 .resumen-total { border-top:1px solid #53647e; margin-top:6px; padding-top:10px; }
 #continuar-etapa { width:100%; margin-top:8px; padding:9px; font-size:14px; background:#2455ff; color:white; }
+
+/* v4.7: resultados finales */
+#resultado-final { width:min(350px,calc(100% - 20px)); max-height:94vh; max-height:94dvh; overflow:auto; margin:auto; padding:18px; border:1px solid #526483; border-radius:20px; background:linear-gradient(155deg,#203457,#111e38 55%); color:#eef5ff; box-shadow:0 20px 70px #000a; text-align:center; }
+#resultado-final::backdrop { background:#050c1cdd; }
+#final-cerrar { position:absolute; top:8px; right:8px; padding:5px 12px; background:transparent; font-size:23px; }
+#final-icono { font-size:42px; line-height:1.1; }
+#final-titulo { font-size:21px; margin:6px 0; }
+#final-record { color:#facc15; font-weight:800; margin:6px 0; }
+.final-marca { display:grid; gap:4px; padding:10px 0 13px; }
+.final-marca span { color:#b9c8e5; font-size:11px; letter-spacing:1px; }
+#final-puntos { color:#facc15; font-size:38px; line-height:1; font-variant-numeric:tabular-nums; }
+#final-diferencia { color:#86efac; font-size:12px; }
+.final-datos { border-block:1px solid #354664; padding:9px 0; text-align:left; }
+.final-datos div { display:flex; justify-content:space-between; gap:8px; padding:4px 0; font-size:14px; }
+.final-datos strong { text-align:right; white-space:nowrap; }
+#final-barra { display:block; width:100%; height:9px; margin:4px 0 8px; accent-color:#4ade80; border:0; border-radius:10px; overflow:hidden; background:#354664; }
+#final-barra::-webkit-progress-bar { background:#354664; } #final-barra::-webkit-progress-value { background:#4ade80; } #final-barra::-moz-progress-bar { background:#4ade80; }
+.final-lema { color:#b9c8e5; font-size:13px; margin:12px 0; }
+#final-repetir,#final-ranking,#final-compartir { width:100%; margin:3px 0; padding:10px; font-size:14px; }
+#final-ranking,#final-compartir { background:#203457; border:1px solid #526483; }
+#final-estado { color:#86efac; font-size:12px; margin:5px 0 0; } #final-estado:empty { display:none; }
+#final-confeti { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+#final-confeti i { position:absolute; left:var(--x); top:-15px; width:7px; height:11px; background:hsl(var(--tono) 90% 65%); animation:final-caer 1.8s var(--d) both; }
+@keyframes final-caer { from { transform:translateY(-15px) rotate(0); opacity:1; } to { transform:translateY(600px) rotate(var(--g)); opacity:0; } }
+@media(prefers-reduced-motion:reduce) { #final-confeti { display:none; } }

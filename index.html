@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>Geografía Mundial v4.6</title>
+        <title>Geografía Mundial v4.7</title>
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
         <link rel="stylesheet" href="style.css">
     <script type="text/javascript">
@@ -100,6 +100,29 @@
             <div class="resumen-fila"><span>Vida extra</span><strong class="resumen-premio">+1 ❤️</strong></div>
             <div class="resumen-fila resumen-total"><strong id="resumen-vidas"></strong><strong id="resumen-puntos"></strong></div>
             <button id="continuar-etapa" type="button" autofocus>Continuar</button>
+        </dialog>
+        <dialog id="resultado-final" aria-labelledby="final-titulo">
+            <div id="final-confeti" aria-hidden="true"></div>
+            <button id="final-cerrar" type="button" aria-label="Cerrar resultados">×</button>
+            <div id="final-icono" aria-hidden="true">🏆</div>
+            <h2 id="final-titulo"></h2>
+            <p id="final-record"></p>
+            <div class="final-marca"><span>PUNTUACIÓN FINAL</span><strong id="final-puntos"></strong><small id="final-diferencia"></small></div>
+            <div class="final-datos">
+                <div><span>🌎 Etapa alcanzada</span><strong id="final-etapa"></strong></div>
+                <div><span>🏁 Etapas completadas</span><strong id="final-completadas"></strong></div>
+                <div><span>✅ Aciertos</span><strong id="final-aciertos"></strong></div>
+                <div><span>❌ Errores</span><strong id="final-errores"></strong></div>
+                <div><span>🎯 Efectividad</span><strong id="final-efectividad"></strong></div>
+                <progress id="final-barra" max="100" value="0" aria-label="Efectividad"></progress>
+                <div><span>⚡ Bonos por rapidez</span><strong id="final-bonos"></strong></div>
+                <div><span>🥇 Récord anterior</span><strong id="final-anterior"></strong></div>
+            </div>
+            <p class="final-lema">¡Siempre estar aprendiendo!</p>
+            <button id="final-repetir" type="button" autofocus>🔄 Volver a jugar</button>
+            <button id="final-ranking" type="button">🏆 Ver ranking mundial</button>
+            <button id="final-compartir" type="button">📲 Compartir mi resultado</button>
+            <p id="final-estado" role="status"></p>
         </dialog>
         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
         <script type="module" src="app.js"></script>
