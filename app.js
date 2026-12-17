@@ -118,6 +118,7 @@ let preguntaCapitalTerritorio = false;
 let preguntaFoto = false;
 let lugarActual = null;
 let lugares = {};
+const fotosUsadas = new Set();
 let cuestionario = [];
 let usadas = new Set();
 let multiple = null;
@@ -155,19 +156,31 @@ function agotarTiempo() {
         solucion = multiple.correcta;
         for (const b of $('opciones').children) { b.disabled = true; if (b.dataset.opcion === solucion) b.classList.add('correcta'); }
     } else {
-        const pais = !ciudadActual && (preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo || modo === 'pais');
-        const lat = ciudadActual ? ciudadActual.lat : pais ? actual.latPais : actual.latCapital;
-        const lon = ciudadActual ? ciudadActual.lon : pais ? actual.lonPais : actual.lonCapital;
-        solucion = ciudadActual ? `${ciudadActual.ciudad}, ${ciudadActual.pais}` : pais ? actual.pais : `${actual.capital}, ${actual.pais}`;
+        const {lat, lon, nombre} = objetivoUbicacion();
+        solucion = nombre;
         const destino = [lat, longitudCercana(lon, map.getCenter().lng)];
         marcas.push(L.circleMarker(destino, {radius:9,color:'#12a150',fillOpacity:1}).addTo(map).bindPopup(solucion));
         map.setView(destino, map.getZoom());
     }
     const mensaje = `⏱ Tiempo agotado · −1 vida · Respuesta: ${solucion}`;
     actualizarMarcadores(); actualizarProgreso(pregunta + 1);
-    if (!vidas) { finalizar('¡Fin de la partida!'); if (multiple) $('panel-opciones').hidden = false; }
+    if (!vidas) { finalizar('¡Fin de la partida!'); if (multiple) $('panel-opciones').hidden = false; if (preguntaFoto) $('panel-foto').hidden = false; }
     else $('next').disabled = false;
     $('feedback').textContent = mensaje;
+}
+
+
+// v4.9: presentación visual independiente de las reglas del juego.
+function estiloPregunta(tipo) {
+    const titulos = {
+        pais: '🌎 LOCALIZA EL PAÍS', bandera: '🌎 LOCALIZA EL PAÍS',
+        capital: '🏛️ LOCALIZA LA CAPITAL', ciudad: '🏙️ LOCALIZA LA CIUDAD',
+        foto: '📷 LOCALIZA EL LUGAR', cultura: '📚 CULTURA GEOGRÁFICA'
+    };
+    $('question').dataset.tipo = tipo;
+    $('tipo-pregunta').dataset.tipo = tipo;
+    $('tipo-pregunta').textContent = titulos[tipo] || '';
+    $('tipo-pregunta').hidden = !titulos[tipo];
 }
 
 function mostrarMultiple(grado) {
@@ -185,6 +198,7 @@ function mostrarMultiple(grado) {
     $('round').textContent = `Pregunta ${pregunta + 1}/10 · ${NOMBRES[grado]}`;
     actualizarMarcadores();
     actualizarProgreso();
+    estiloPregunta('cultura');
     $('question').textContent = multiple.pregunta;
     $('limit').textContent = `Selecciona una respuesta · ${({ 1: 500, 2: 750, 3: 1000 })[grado].toLocaleString('es-MX')} puntos`;
     $('feedback').textContent = 'Elige una de las cuatro opciones.';
@@ -229,13 +243,35 @@ function descripcionLugar(p) {
 }
 const isoPais = p => String(p.iso || '').toLowerCase();
 
+// v4.8: selección por fotografía, no por dificultad del país.
 function tomarPaisFoto(grado) {
-    const todos = paises.filter(p => lugares[isoPais(p)]?.length > 0);
-    const preferidos = todos.filter(p => p.grado === grado);
-    const elegido = mezclar(preferidos.length ? preferidos : todos)[0];
+    const todos = Object.entries(lugares).flatMap(([iso, lista]) =>
+        lista.map(lugar => ({iso, lugar})));
+    const disponibles = todos.filter(({lugar}) => !fotosUsadas.has(lugar.archivo));
+    const preferidos = disponibles.filter(({lugar}) => lugar.grado === grado);
+    const elegido = mezclar(preferidos.length ? preferidos : disponibles)[0];
     if (!elegido) return null;
-    lugarActual = mezclar(lugares[isoPais(elegido)])[0];
-    return elegido;
+    lugarActual = elegido.lugar;
+    fotosUsadas.add(lugarActual.archivo);
+    return paises.find(p => isoPais(p) === elegido.iso) || {
+        iso: elegido.iso, pais: elegido.iso === 'hk' ? 'Hong Kong' : elegido.iso.toUpperCase(),
+        latPais: lugarActual.lat, lonPais: lugarActual.lon
+    };
+}
+
+// Un único objetivo para mostrar el límite, responder y revelar al agotarse el tiempo.
+function objetivoUbicacion() {
+    if (preguntaFoto && lugarActual) return {
+        lat: lugarActual.lat, lon: lugarActual.lon, grado: lugarActual.grado,
+        limite: LIMITES.pais[lugarActual.grado],
+        nombre: `${lugarActual.nombre}${lugarActual.ciudad ? ' — ' + lugarActual.ciudad : ''}, ${actual.pais}`
+    };
+    const grado = gradoPregunta();
+    const tipo = ciudadActual ? 'capital' : (preguntaBandera || preguntaCapitalTerritorio || preguntaFotoRespaldo) ? 'pais' : modo;
+    return {grado, limite: LIMITES[tipo][grado],
+        lat: tipo === 'pais' ? actual.latPais : actual.latCapital,
+        lon: tipo === 'pais' ? actual.lonPais : actual.lonCapital,
+        nombre: tipo === 'pais' ? actual.pais : `${actual.capital}, ${actual.pais}`};
 }
 
 function mostrarFoto() {
@@ -250,10 +286,15 @@ function mostrarFoto() {
         if (actual !== paisFoto || terminado || respondida || !preguntaFoto) return;
         preguntaFoto = false;
         panel.hidden = true;
+        estiloPregunta('pais');
         $('question').textContent = `¿Dónde está ${actual.pais}?`;
         // La pregunta de respaldo conserva el objetivo territorial.
         preguntaCapitalTerritorio = false;
         preguntaFotoRespaldo = true;
+        const objetivo = objetivoUbicacion();
+        $('round').textContent = `Pregunta ${pregunta + 1}/10 · ${NOMBRES[objetivo.grado]}`;
+        $('limit').textContent = `Distancia máxima: ${objetivo.limite.toLocaleString('es-MX')} km`;
+        $('level').textContent = `Etapa ${etapa}: Países`;
     };
     img.src = `./imagenes/${lugarActual.archivo}`;
 }
@@ -390,7 +431,7 @@ function crearProgreso() {
 
     const preguntaElemento = $('question');
 
-    preguntaElemento.parentNode.insertBefore(contenedor, preguntaElemento);
+    preguntaElemento.parentNode.insertBefore(contenedor, $('tipo-pregunta'));
 
 }
 
@@ -581,8 +622,9 @@ function mostrarPregunta() {
 
     actualizarProgreso();
 
+    estiloPregunta(ciudadActual ? 'ciudad' : preguntaFoto ? 'foto' : preguntaBandera ? 'bandera' : preguntaCapitalTerritorio || modo === 'pais' ? 'pais' : 'capital');
     $('question').textContent = ciudadActual ? `¿Dónde está ${ciudadActual.ciudad}, ${ciudadActual.pais}?` : preguntaFoto
-        ? '¿En qué país se encuentra este lugar?'
+        ? '¿Dónde se encuentra este lugar emblemático?'
         : preguntaBandera
 
         ? '¿Dónde está el territorio de esta bandera?'
@@ -602,7 +644,9 @@ function mostrarPregunta() {
 
     // Las preguntas de bandera buscan el país, incluso en etapas de capitales.
 
-    const limite = LIMITES[ciudadActual ? 'capital' : preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo ? 'pais' : modo][grado];
+    const {limite, grado: gradoReal} = objetivoUbicacion();
+    $('round').textContent = `Pregunta ${pregunta + 1}/10 · ${NOMBRES[gradoReal]}`;
+    if (preguntaFoto) $('level').textContent = `Etapa ${etapa}: Lugares emblemáticos`;
 
     $('limit').textContent = `Distancia máxima: ${limite.toLocaleString('es-MX')} km`;
 
@@ -623,6 +667,7 @@ function finalizar(mensaje) {
 
     $('next').disabled = true;
 
+    estiloPregunta('');
     $('question').textContent = mensaje;
 
     $('panel-bandera').style.display = 'none';
@@ -647,15 +692,7 @@ function responder(evento) {
     const tiempo = tiempoRespuesta(); if (!tiempo) return;
     respondida = true;
 
-    const grado = gradoPregunta();
-
-    const tipoUbicacion = ciudadActual ? 'capital' : (preguntaBandera || preguntaCapitalTerritorio || preguntaFoto || preguntaFotoRespaldo) ? 'pais' : modo;
-
-    const limite = LIMITES[tipoUbicacion][grado];
-
-    const lat = tipoUbicacion === 'pais' ? actual.latPais : actual.latCapital;
-
-    const lon = tipoUbicacion === 'pais' ? actual.lonPais : actual.lonCapital;
+    const {limite, lat, lon, nombre} = objetivoUbicacion();
 
     const respuesta = [evento.latlng.lat, evento.latlng.lng];
 
@@ -683,7 +720,7 @@ function responder(evento) {
 
         radius: 9, color: '#12a150', fillOpacity: 1
 
-    }).addTo(map).bindPopup(`Ubicación correcta: ${tipoUbicacion === 'pais' ? actual.pais : actual.capital}`));
+    }).addTo(map).bindPopup(`Ubicación correcta: ${nombre}`));
 
     marcas.push(L.polyline([respuesta, correcto], {
 
@@ -700,7 +737,7 @@ function responder(evento) {
 
         ` ${km.toLocaleString('es-MX')} km · ${ganados} pts + ${acierto ? tiempo.bono : 0} bono (${tiempo.segundos} s) = ${ganados + (acierto ? tiempo.bono : 0)} pts.` +
 
-        (acierto ? '' : ` Pierdes una vida. Ubicación correcta: ${tipoUbicacion === 'pais' ? actual.pais : actual.capital + ', ' + actual.pais}.`) +
+        (acierto ? '' : ` Pierdes una vida. Ubicación correcta: ${nombre}.`) +
 
         (preguntaBandera ? ` La bandera corresponde a ${actual.pais}.` : '') +
 
@@ -773,7 +810,7 @@ bienvenida.addEventListener('cancel', evento => evento.preventDefault());
 bienvenida.addEventListener('close', () => { map.invalidateSize({ pan: false }); if (!respondida && !terminado) iniciarReloj(); });
 
 function reiniciar() {
-    detenerReloj(); ciudadesUsadas.clear(); $('reloj').hidden = true;
+    detenerReloj(); ciudadesUsadas.clear(); fotosUsadas.clear(); $('reloj').hidden = true;
     if (!bienvenida.open) bienvenida.showModal();
 
     recordAnterior = leerRecord();
@@ -876,6 +913,9 @@ async function iniciar() {
                 .map(([iso, lista]) => [iso, lista.filter(lugar =>
                     lugar && typeof lugar.nombre === 'string' && lugar.nombre.trim() &&
                     typeof lugar.archivo === 'string' &&
+                    [1, 2, 3].includes(lugar.grado) &&
+                    Number.isFinite(lugar.lat) && Math.abs(lugar.lat) <= 90 &&
+                    Number.isFinite(lugar.lon) && Math.abs(lugar.lon) <= 180 &&
                     new RegExp('^' + iso + '[0-9]{2,}\\.jpg$').test(lugar.archivo)
                 )]));
         } catch (error) {
@@ -898,6 +938,7 @@ async function iniciar() {
 
         console.error(error);
 
+        estiloPregunta('');
         $('question').textContent = 'No se pudo cargar paises.json';
 
         $('feedback').textContent = 'Verifica que paises.json esté en la misma carpeta y abre el juego con Live Server.';

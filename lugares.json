@@ -1,177 +1,474 @@
 {
-  "au": [
-    {
-      "archivo": "au01.jpg",
-      "nombre": "Ópera de Sídney",
-      "ciudad": "Sídney"
-    }
-  ],
   "ae": [
     {
       "archivo": "ae01.jpg",
       "nombre": "Burj Khalifa",
-      "ciudad": "Dubái"
+      "ciudad": "Dubái",
+      "lat": 25.1972,
+      "lon": 55.2744,
+      "grado": 2
+    }
+  ],
+  "au": [
+    {
+      "archivo": "au01.jpg",
+      "nombre": "Ópera de Sídney",
+      "ciudad": "Sídney",
+      "lat": -33.8568,
+      "lon": 151.2153,
+      "grado": 1
+    },
+    {
+      "archivo": "au02.jpg",
+      "nombre": "Uluru (Ayers Rock)",
+      "ciudad": "Territorio del Norte",
+      "lat": -25.3444,
+      "lon": 131.0369,
+      "grado": 2
     }
   ],
   "br": [
     {
       "archivo": "br01.jpg",
       "nombre": "Cristo Redentor",
-      "ciudad": "Río de Janeiro"
-    }
-  ],
-  "gb": [
+      "ciudad": "Río de Janeiro",
+      "lat": -22.9519,
+      "lon": -43.2105,
+      "grado": 1
+    },
     {
-      "archivo": "gb01.jpg",
-      "nombre": "Big Ben",
-      "ciudad": "Londres"
+      "archivo": "br02.jpg",
+      "nombre": "Playa de Copacabana",
+      "ciudad": "Río de Janeiro",
+      "lat": -22.9711,
+      "lon": -43.1822,
+      "grado": 2
     }
   ],
   "ca": [
     {
       "archivo": "ca01.jpg",
       "nombre": "Cataratas del Niágara",
-      "ciudad": "Niagara Falls (frontera con Estados Unidos)"
+      "ciudad": "Niagara Falls (frontera con Estados Unidos)",
+      "lat": 43.0799,
+      "lon": -79.0747,
+      "grado": 1
+    },
+    {
+      "archivo": "ca02.jpg",
+      "nombre": "Vista panorámica de Vancouver",
+      "ciudad": "Vancouver, Columbia Británica",
+      "lat": 49.2768,
+      "lon": -123.1118,
+      "grado": 3
     }
   ],
-    "cl": [
+  "ch": [
+    {
+      "archivo": "ch01.jpg",
+      "nombre": "Gran Colisionador de Hadrones (CERN)",
+      "ciudad": "Meyrin",
+      "lat": 46.233,
+      "lon": 6.0557,
+      "grado": 3
+    }
+  ],
+  "cl": [
     {
       "archivo": "cl01.jpg",
       "nombre": "Moáis de la Isla de Pascua",
-      "ciudad": "Isla de Pascua (Rapa Nui)"
+      "ciudad": "Isla de Pascua (Rapa Nui)",
+      "lat": -27.1259,
+      "lon": -109.2769,
+      "grado": 2
     }
   ],
   "cn": [
     {
       "archivo": "cn01.jpg",
       "nombre": "Gran Muralla China",
-      "ciudad": "Alrededores de Pekín"
+      "ciudad": "Alrededores de Pekín",
+      "lat": 40.4319,
+      "lon": 116.5704,
+      "grado": 1
+    },
+    {
+      "archivo": "cn02.jpg",
+      "nombre": "Torre de la Perla Oriental",
+      "ciudad": "Shanghái",
+      "lat": 31.2397,
+      "lon": 121.4998,
+      "grado": 2
+    },
+    {
+      "archivo": "cn03.jpg",
+      "nombre": "Monasterio budista tibetano",
+      "ciudad": "Lhasa, Tíbet (referencia provisional)",
+      "lat": 29.65,
+      "lon": 91.1,
+      "grado": 3
     }
   ],
   "de": [
     {
       "archivo": "de01.jpg",
       "nombre": "Puerta de Brandeburgo",
-      "ciudad": "Berlín"
+      "ciudad": "Berlín",
+      "lat": 52.5163,
+      "lon": 13.3777,
+      "grado": 2
     }
   ],
   "eg": [
     {
       "archivo": "eg01.jpg",
       "nombre": "Pirámides de Guiza",
-      "ciudad": "Guiza"
+      "ciudad": "Guiza",
+      "lat": 29.9792,
+      "lon": 31.1342,
+      "grado": 1
     }
   ],
   "es": [
     {
       "archivo": "es01.jpg",
       "nombre": "Basílica de la Sagrada Familia",
-      "ciudad": "Barcelona"
+      "ciudad": "Barcelona",
+      "lat": 41.4036,
+      "lon": 2.1744,
+      "grado": 1
+    },
+    {
+      "archivo": "es02.jpg",
+      "nombre": "Encierros de San Fermín",
+      "ciudad": "Pamplona, Navarra",
+      "lat": 42.8185,
+      "lon": -1.644,
+      "grado": 2
     }
   ],
   "fr": [
     {
       "archivo": "fr01.jpg",
       "nombre": "Torre Eiffel",
-      "ciudad": "París"
+      "ciudad": "París",
+      "lat": 48.8584,
+      "lon": 2.2945,
+      "grado": 1
+    },
+    {
+      "archivo": "fr02.jpg",
+      "nombre": "Museo del Louvre",
+      "ciudad": "París",
+      "lat": 48.8606,
+      "lon": 2.3376,
+      "grado": 1
+    }
+  ],
+  "gb": [
+    {
+      "archivo": "gb01.jpg",
+      "nombre": "Big Ben",
+      "ciudad": "Londres",
+      "lat": 51.5007,
+      "lon": -0.1246,
+      "grado": 1
+    },
+    {
+      "archivo": "gb02.jpg",
+      "nombre": "Festival del Queso Rodante",
+      "ciudad": "Cooper's Hill, Gloucestershire",
+      "lat": 51.83,
+      "lon": -2.158,
+      "grado": 3
     }
   ],
   "gr": [
     {
       "archivo": "gr01.jpg",
       "nombre": "Partenón",
-      "ciudad": "Atenas"
+      "ciudad": "Atenas",
+      "lat": 37.9715,
+      "lon": 23.7267,
+      "grado": 2
+    }
+  ],
+  "hk": [
+    {
+      "archivo": "hk01.jpg",
+      "nombre": "Monster Building",
+      "ciudad": "Quarry Bay, Hong Kong",
+      "lat": 22.2842,
+      "lon": 114.2125,
+      "grado": 3
     }
   ],
   "in": [
     {
       "archivo": "in01.jpg",
       "nombre": "Taj Mahal",
-      "ciudad": "Agra"
+      "ciudad": "Agra",
+      "lat": 27.1751,
+      "lon": 78.0421,
+      "grado": 1
+    }
+  ],
+  "is": [
+    {
+      "archivo": "is01.jpg",
+      "nombre": "Iglesia Hallgrímskirkja",
+      "ciudad": "Reikiavik",
+      "lat": 64.1417,
+      "lon": -21.9266,
+      "grado": 2
     }
   ],
   "it": [
     {
       "archivo": "it01.jpg",
       "nombre": "Coliseo Romano",
-      "ciudad": "Roma"
+      "ciudad": "Roma",
+      "lat": 41.8902,
+      "lon": 12.4922,
+      "grado": 1
+    },
+    {
+      "archivo": "it02.jpg",
+      "nombre": "Gran Canal de Venecia",
+      "ciudad": "Venecia",
+      "lat": 45.438,
+      "lon": 12.3358,
+      "grado": 1
+    },
+    {
+      "archivo": "it03.jpg",
+      "nombre": "Torre inclinada de Pisa",
+      "ciudad": "Pisa, Toscana",
+      "lat": 43.723,
+      "lon": 10.3966,
+      "grado": 1
     }
   ],
   "jo": [
     {
       "archivo": "jo01.jpg",
       "nombre": "Petra",
-      "ciudad": "Petra"
+      "ciudad": "Petra",
+      "lat": 30.3285,
+      "lon": 35.4444,
+      "grado": 3
     }
   ],
   "jp": [
     {
       "archivo": "jp01.jpg",
       "nombre": "Monte Fuji",
-      "ciudad": ""
+      "ciudad": "",
+      "lat": 35.3606,
+      "lon": 138.7274,
+      "grado": 1
+    },
+    {
+      "archivo": "jp02.jpg",
+      "nombre": "Cruce de Shibuya",
+      "ciudad": "Tokio",
+      "lat": 35.6595,
+      "lon": 139.7005,
+      "grado": 2
     }
   ],
-    "ke": [
+  "ke": [
     {
       "archivo": "ke01.jpg",
       "nombre": "Parque Nacional de Amboseli",
-      "ciudad": "Condado de Kajiado"
+      "ciudad": "Condado de Kajiado",
+      "lat": -2.6527,
+      "lon": 37.2606,
+      "grado": 3
+    },
+    {
+      "archivo": "ke02.jpg",
+      "nombre": "Danza tradicional masái",
+      "ciudad": "Reserva Nacional Masái Mara (referencia regional)",
+      "lat": -1.4061,
+      "lon": 35.0194,
+      "grado": 3
     }
   ],
   "ma": [
     {
       "archivo": "ma01.jpg",
       "nombre": "Mezquita Hassan II",
-      "ciudad": "Casablanca , Marruecos"
+      "ciudad": "Casablanca , Marruecos",
+      "lat": 33.6085,
+      "lon": -7.6326,
+      "grado": 3
     }
   ],
-  "mn": [
+  "mm": [
     {
-      "archivo": "mn01.jpg",
-      "nombre": "Estatua ecuestre de Gengis Kan",
-      "ciudad": "Tsonjin Boldog , Mongolia"
+      "archivo": "mm01.jpg",
+      "nombre": "Pagoda Shwedagon",
+      "ciudad": "Rangún (Yangón)",
+      "lat": 16.7983,
+      "lon": 96.1496,
+      "grado": 3
     }
   ],
   "mx": [
     {
       "archivo": "mx01.jpg",
       "nombre": "Chichén Itzá",
-      "ciudad": "Yucatán"
+      "ciudad": "Yucatán",
+      "lat": 20.6843,
+      "lon": -88.5678,
+      "grado": 1
+    },
+    {
+      "archivo": "mx02.jpg",
+      "nombre": "Palacio de Bellas Artes",
+      "ciudad": "Ciudad de México",
+      "lat": 19.4352,
+      "lon": -99.1412,
+      "grado": 1
+    },
+    {
+      "archivo": "mx03.jpg",
+      "nombre": "El Arco de Cabo San Lucas",
+      "ciudad": "Cabo San Lucas, Baja California Sur",
+      "lat": 22.8769,
+      "lon": -109.8946,
+      "grado": 2
     }
   ],
   "my": [
     {
       "archivo": "my01.jpg",
       "nombre": "Torres Petronas",
-      "ciudad": "Kuala Lumpur , Malasia"
+      "ciudad": "Kuala Lumpur , Malasia",
+      "lat": 3.1579,
+      "lon": 101.7117,
+      "grado": 2
     }
   ],
-  "ru": [
+  "nl": [
     {
-      "archivo": "ru01.jpg",
-      "nombre": "Catedral de San Basilio",
-      "ciudad": "Moscú"
+      "archivo": "nl01.jpg",
+      "nombre": "Campos de tulipanes y molinos de viento",
+      "ciudad": "Lisse, región de Bollenstreek",
+      "lat": 52.27,
+      "lon": 4.55,
+      "grado": 1
     }
   ],
   "pa": [
     {
       "archivo": "pa01.jpg",
       "nombre": "Canal de Panamá",
-      "ciudad": "Entre Ciudad de Panamá y Colón"
+      "ciudad": "Entre Ciudad de Panamá y Colón",
+      "lat": 9.08,
+      "lon": -79.68,
+      "grado": 2
     }
   ],
   "pe": [
     {
       "archivo": "pe01.jpg",
       "nombre": "Machu Picchu",
-      "ciudad": "Cusco"
+      "ciudad": "Cusco",
+      "lat": -13.1631,
+      "lon": -72.545,
+      "grado": 2
+    }
+  ],
+  "ru": [
+    {
+      "archivo": "ru01.jpg",
+      "nombre": "Catedral de San Basilio",
+      "ciudad": "Moscú",
+      "lat": 55.7525,
+      "lon": 37.6231,
+      "grado": 1
+    },
+    {
+      "archivo": "ru02.jpg",
+      "nombre": "Palacio de Peterhof",
+      "ciudad": "Peterhof, San Petersburgo",
+      "lat": 59.8845,
+      "lon": 29.9088,
+      "grado": 3
+    }
+  ],
+  "se": [
+    {
+      "archivo": "se01.jpg",
+      "nombre": "Hotel de Hielo (ICEHOTEL)",
+      "ciudad": "Jukkasjärvi",
+      "lat": 67.8497,
+      "lon": 20.5953,
+      "grado": 3
     }
   ],
   "us": [
     {
       "archivo": "us01.jpg",
       "nombre": "Estatua de la Libertad",
-      "ciudad": "Nueva York"
+      "ciudad": "Nueva York",
+      "lat": 40.6892,
+      "lon": -74.0445,
+      "grado": 1
+    },
+    {
+      "archivo": "us02.jpg",
+      "nombre": "Las Vegas",
+      "ciudad": "Las Vegas, Nevada",
+      "lat": 36.1147,
+      "lon": -115.1728,
+      "grado": 1
+    },
+    {
+      "archivo": "us03.jpg",
+      "nombre": "Times Square",
+      "ciudad": "Nueva York",
+      "lat": 40.758,
+      "lon": -73.9855,
+      "grado": 1
+    },
+    {
+      "archivo": "us04.jpg",
+      "nombre": "Danza tradicional Hula",
+      "ciudad": "Honolulu, Hawái (referencia regional)",
+      "lat": 21.3069,
+      "lon": -157.8583,
+      "grado": 2
+    },
+    {
+      "archivo": "us05.jpg",
+      "nombre": "Puente Golden Gate",
+      "ciudad": "San Francisco, California",
+      "lat": 37.8199,
+      "lon": -122.4783,
+      "grado": 1
+    }
+  ],
+  "uz": [
+    {
+      "archivo": "uz01.jpg",
+      "nombre": "Mausoleo de Gur-e Amir",
+      "ciudad": "Samarcanda",
+      "lat": 39.6486,
+      "lon": 66.9688,
+      "grado": 3
+    }
+  ],
+  "vu": [
+    {
+      "archivo": "vu01.jpg",
+      "nombre": "Salto ritual Naghol",
+      "ciudad": "Isla de Pentecostés",
+      "lat": -16.0,
+      "lon": 168.2,
+      "grado": 3
     }
   ]
 }

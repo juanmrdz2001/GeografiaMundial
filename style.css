@@ -508,3 +508,14 @@ footer { text-align: center; padding: 18px; font-size: .85rem; }
 #final-confeti i { position:absolute; left:var(--x); top:-15px; width:7px; height:11px; background:hsl(var(--tono) 90% 65%); animation:final-caer 1.8s var(--d) both; }
 @keyframes final-caer { from { transform:translateY(-15px) rotate(0); opacity:1; } to { transform:translateY(600px) rotate(var(--g)); opacity:0; } }
 @media(prefers-reduced-motion:reduce) { #final-confeti { display:none; } }
+
+
+/* v4.9: tipos de pregunta, con texto y color para distinguir el objetivo. */
+#tipo-pregunta { text-align:center; font-size:clamp(12px,2.5vw,15px); font-weight:800; letter-spacing:.07em; margin:8px 0 4px; line-height:1.3; }
+#question { font-size:clamp(21px,3.2vw,30px); font-weight:800; line-height:1.25; margin:4px 0 8px; overflow-wrap:anywhere; }
+#question[data-tipo="pais"], #tipo-pregunta[data-tipo="pais"],
+#question[data-tipo="bandera"], #tipo-pregunta[data-tipo="bandera"] { color:#86efac; }
+#question[data-tipo="capital"], #tipo-pregunta[data-tipo="capital"] { color:#fcd34d; }
+#question[data-tipo="ciudad"], #tipo-pregunta[data-tipo="ciudad"] { color:#7dd3fc; }
+#question[data-tipo="foto"], #tipo-pregunta[data-tipo="foto"] { color:#d8b4fe; }
+#question[data-tipo="cultura"], #tipo-pregunta[data-tipo="cultura"] { color:#fff; }
