@@ -3,7 +3,7 @@
     "id": 1,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Mahatma Gandhi?",
+    "pregunta": "¿En qué país nació Mahatma Gandhi?",
     "opciones": [
       "India",
       "Nepal",
@@ -17,7 +17,7 @@
     "id": 2,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Lionel Messi?",
+    "pregunta": "¿En qué país nació Lionel Messi?",
     "opciones": [
       "Bolivia",
       "Argentina",
@@ -31,7 +31,7 @@
     "id": 3,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Cristiano Ronaldo?",
+    "pregunta": "¿En qué país nació Cristiano Ronaldo?",
     "opciones": [
       "Malta",
       "Irlanda",
@@ -45,7 +45,7 @@
     "id": 4,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Frida Kahlo?",
+    "pregunta": "¿En qué país nació Frida Kahlo?",
     "opciones": [
       "Estados Unidos",
       "México",
@@ -59,7 +59,7 @@
     "id": 5,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Pablo Picasso?",
+    "pregunta": "¿En qué país nació Pablo Picasso?",
     "opciones": [
       "España",
       "San Marino",
@@ -87,7 +87,7 @@
     "id": 7,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Albert Einstein?",
+    "pregunta": "¿En qué país nació Albert Einstein?",
     "opciones": [
       "Alemania",
       "Portugal",
@@ -101,7 +101,7 @@
     "id": 8,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació William Shakespeare?",
+    "pregunta": "¿En qué país nació William Shakespeare?",
     "opciones": [
       "España",
       "Reino Unido",
@@ -115,7 +115,7 @@
     "id": 9,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Pelé?",
+    "pregunta": "¿En qué país nació Pelé?",
     "opciones": [
       "Colombia",
       "Perú",
@@ -129,7 +129,7 @@
     "id": 10,
     "grado": 1,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Shakira?",
+    "pregunta": "¿En qué país nació Shakira?",
     "opciones": [
       "Perú",
       "Bolivia",
@@ -171,7 +171,7 @@
     "id": 13,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Marie Curie?",
+    "pregunta": "¿En qué país nació Marie Curie?",
     "opciones": [
       "Bulgaria",
       "Serbia",
@@ -185,7 +185,7 @@
     "id": 14,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Nelson Mandela?",
+    "pregunta": "¿En qué país nació Nelson Mandela?",
     "opciones": [
       "Sudáfrica",
       "Botsuana",
@@ -199,7 +199,7 @@
     "id": 15,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Pablo Neruda?",
+    "pregunta": "¿En qué país nació Pablo Neruda?",
     "opciones": [
       "Ecuador",
       "Venezuela",
@@ -213,7 +213,7 @@
     "id": 16,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Bob Marley?",
+    "pregunta": "¿En qué país nació Bob Marley?",
     "opciones": [
       "Jamaica",
       "Costa Rica",
@@ -241,7 +241,7 @@
     "id": 18,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Nayib Bukele?",
+    "pregunta": "¿En qué país nació Nayib Bukele?",
     "opciones": [
       "Costa Rica",
       "Arabia Saudita",
@@ -255,7 +255,7 @@
     "id": 19,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Ernesto Che Guevara?",
+    "pregunta": "¿En qué país nació Ernesto Che Guevara?",
     "opciones": [
       "Cuba",
       "Guatemala",
@@ -269,7 +269,7 @@
     "id": 20,
     "grado": 2,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Vincent van Gogh?",
+    "pregunta": "¿En qué país nació Vincent van Gogh?",
     "opciones": [
       "Suiza",
       "Países Bajos",
@@ -283,7 +283,7 @@
     "id": 21,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Karl Marx (Economista)?",
+    "pregunta": "¿En qué país nació Karl Marx (Economista)?",
     "opciones": [
       "Noruega",
       "Alemania",
@@ -311,7 +311,7 @@
     "id": 23,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Nadia Comaneci (Gimnasta)?",
+    "pregunta": "¿En qué país nació Nadia Comaneci (Gimnasta)?",
     "opciones": [
       "Noruega",
       "Rumania",
@@ -325,7 +325,7 @@
     "id": 24,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Magnus Carlsen (Ajedrecista)?",
+    "pregunta": "¿En qué país nació Magnus Carlsen (Ajedrecista)?",
     "opciones": [
       "Noruega",
       "Dinamarca",
@@ -339,7 +339,7 @@
     "id": 25,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Efren Reyes (Billarista)?",
+    "pregunta": "¿En qué país nació Efren Reyes (Billarista)?",
     "opciones": [
       "Mexico",
       "Colombia",
@@ -353,7 +353,7 @@
     "id": 26,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació Muhammad Ali(Boxeador)?",
+    "pregunta": "¿En qué país nació Muhammad Ali(Boxeador)?",
     "opciones": [
       "India",
       "Estados Unidos",
@@ -381,7 +381,7 @@
     "id": 28,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació el Cantante Bono (Paul David Hewson)?",
+    "pregunta": "¿En qué país nació el Cantante Bono (Paul David Hewson)?",
     "opciones": [
       "Jordania",
       "Reino Unido",
@@ -395,7 +395,7 @@
     "id": 29,
     "grado": 3,
     "categoria": "Personajes famosos",
-    "pregunta": "¿En qué país actual nació el escritor Gabriel García Márquez?",
+    "pregunta": "¿En qué país nació el escritor Gabriel García Márquez?",
     "opciones": [
       "Mexico",
       "Panama",

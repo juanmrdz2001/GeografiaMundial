@@ -25,8 +25,26 @@
       "lat": -25.3444,
       "lon": 131.0369,
       "grado": 2
-    }
+    },
+    {
+    "archivo": "au03.jpg",
+    "nombre": "Canguro en la playa de Lucky Bay",
+    "ciudad": "Australia Occidental",
+    "lat": -33.9970,
+    "lon": 122.2250,
+    "grado": 2
+}
   ],
+  "ar": [
+    {
+        "archivo": "ar01.jpg",
+        "nombre": "Gaucho argentino y mate tradicional",
+        "ciudad": "San Antonio de Areco, Buenos Aires",
+        "lat": -34.2500,
+        "lon": -59.4700,
+        "grado": 2
+    }
+],
   "br": [
     {
       "archivo": "br01.jpg",
@@ -71,7 +89,15 @@
       "lat": 46.233,
       "lon": 6.0557,
       "grado": 3
-    }
+    },
+    {
+    "archivo": "ch02.jpg",
+    "nombre": "Reloj de Flores de Ginebra",
+    "ciudad": "Ginebra",
+    "lat": 46.2031,
+    "lon": 6.1487,
+    "grado": 2
+}
   ],
   "cl": [
     {
@@ -181,7 +207,15 @@
       "lat": 51.83,
       "lon": -2.158,
       "grado": 3
-    }
+    },
+    {
+    "archivo": "gb03.jpg",
+    "nombre": "Stonehenge",
+    "ciudad": "Amesbury, Inglaterra",
+    "lat": 51.1789,
+    "lon": -1.8262,
+    "grado": 1
+}
   ],
   "gr": [
     {
@@ -249,6 +283,16 @@
       "grado": 1
     }
   ],
+  "iq": [
+    {
+        "archivo": "iq01.jpg",
+        "nombre": "Gran Zigurat de Ur",
+        "ciudad": "Ur, Nasiriya",
+        "lat": 30.9625,
+        "lon": 46.1031,
+        "grado": 3
+    }
+],
   "jo": [
     {
       "archivo": "jo01.jpg",
@@ -305,6 +349,16 @@
       "grado": 3
     }
   ],
+"mg": [
+    {
+        "archivo": "mg01.jpg",
+        "nombre": "Avenida de los Baobabs",
+        "ciudad": "Morondava",
+        "lat": -20.2510,
+        "lon": 44.4195,
+        "grado": 2
+    }
+],
   "mm": [
     {
       "archivo": "mm01.jpg",
@@ -361,6 +415,26 @@
       "grado": 1
     }
   ],
+  "nz": [
+    {
+        "archivo": "nz01.jpg",
+        "nombre": "Ave kiwi",
+        "ciudad": "Nueva Zelanda",
+        "lat": -41.5000,
+        "lon": 172.5000,
+        "grado": 2
+    }
+],
+"lk": [
+    {
+        "archivo": "lk01.jpg",
+        "nombre": "Plantaciones de té de Ceilán",
+        "ciudad": "Nuwara Eliya",
+        "lat": 6.9497,
+        "lon": 80.7891,
+        "grado": 3
+    }
+],
   "pa": [
     {
       "archivo": "pa01.jpg",
@@ -461,6 +535,16 @@
       "grado": 3
     }
   ],
+"va": [
+    {
+        "archivo": "va01.jpg",
+        "nombre": "Plaza de San Pedro",
+        "ciudad": "Ciudad del Vaticano",
+        "lat": 41.9022,
+        "lon": 12.4573,
+        "grado": 1
+    }
+],
   "vu": [
     {
       "archivo": "vu01.jpg",
